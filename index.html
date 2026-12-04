@@ -57,6 +57,11 @@
         .nav a { color: #ffffff; text-decoration: none; font-size: 12px; padding: 5px 10px; border-radius: 6px; background: rgba(255, 255, 255, 0.18); transition: background 0.2s; font-weight: 500; }
         .nav a:hover { background: rgba(255, 255, 255, 0.32); }
 
+        /* NAYA SEARCH BAR DESIGN */
+        .search-container { max-width: 1100px; margin: 15px auto 0; padding: 0 20px; }
+        .search-box { width: 100%; padding: 12px 20px; border-radius: 30px; border: none; font-size: 14px; outline: none; box-shadow: 0 2px 5px rgba(0,0,0,0.1); transition: 0.2s; }
+        .search-box:focus { box-shadow: 0 4px 12px rgba(0,0,0,0.2); }
+
         /* Main Layout */
         .container { max-width: 1100px; margin: 0 auto; padding: 20px; }
         .page-title { font-size: 24px; color: #1d1d1f; margin: 10px 0 20px; font-weight: 800; text-align: center; }
@@ -99,6 +104,7 @@
             .compact-card .name { font-size: 12px; }
             .category-title { font-size: 13px; }
             .page-title { font-size: 20px; }
+            .search-container { padding: 0 10px; }
         }
     </style>
 </head>
@@ -119,12 +125,17 @@
         </div>
     </header>
 
+    <!-- NAYA SEARCH BAR YAHAN ADD KIYA HAI -->
+    <div class="search-container">
+        <input type="text" id="toolSearch" class="search-box" placeholder="🔍 Search any tool (e.g., Photo Merger, PDF to Word)...">
+    </div>
+
     <main class="container">
         <h1 class="page-title">🛠️ All Free Online Tools</h1>
 
         <!-- 1. PDF & Document Tools -->
         <h2 class="category-title">📄 PDF & Document Tools</h2>
-        <div class="compact-grid">
+        <div class="compact-grid tool-grid">
             <a href="/ppt-to-pdf" class="compact-card"><span class="icon">🖼️</span><div><div class="name">PPT to PDF</div><div class="sub">Merge Slides</div></div></a>
             <a href="/pdf-password-remover" class="compact-card"><span class="icon">🔑</span><div><div class="name">PDF Password</div><div class="sub">Remove Password</div></div></a>
             <a href="/jpg-to-pdf" class="compact-card"><span class="icon">📄</span><div><div class="name">JPG to PDF</div><div class="sub">Convert Images</div></div></a>
@@ -140,7 +151,7 @@
 
         <!-- 2. Image & Photo Tools -->
         <h2 class="category-title">🖼️ Image & Photo Tools</h2>
-        <div class="compact-grid">
+        <div class="compact-grid tool-grid">
             <a href="/image-compressor" class="compact-card"><span class="icon">🔥</span><div><div class="name">Image Compressor</div><div class="sub">Exact KB Target</div></div></a>
             <a href="/image-size-increaser" class="compact-card"><span class="icon">📈</span><div><div class="name">Size Increaser</div><div class="sub">Increase KB</div></div></a>
             <a href="/photo-merger" class="compact-card"><span class="icon">🔗</span><div><div class="name">Photo Merger</div><div class="sub">Merge photos</div></div></a>
@@ -150,7 +161,7 @@
 
         <!-- 3. Finance, Exam & Health Tools -->
         <h2 class="category-title">🧮 Finance, Exam & Health Tools</h2>
-        <div class="compact-grid">
+        <div class="compact-grid tool-grid">
             <a href="/gst-invoice-generator" class="compact-card"><span class="icon">💰</span><div><div class="name">GST Invoice</div><div class="sub">Bill Generator</div></div></a>
             <a href="/gst-calculator" class="compact-card"><span class="icon">🧮</span><div><div class="name">GST Calculator</div><div class="sub">Add/Remove Tax</div></div></a>
             <a href="/exam-photo-checker" class="compact-card"><span class="icon">🔍</span><div><div class="name">Photo Checker</div><div class="sub">Exam Valid size</div></div></a>
@@ -163,7 +174,7 @@
 
         <!-- 4. Other Tools -->
         <h2 class="category-title">💱 Other Tools</h2>
-        <div class="compact-grid">
+        <div class="compact-grid tool-grid">
             <a href="/fancy-text-generator" class="compact-card"><span class="icon">✨</span><div><div class="name">Fancy Text</div><div class="sub">70+ Stylish Fonts</div></div></a>
             <a href="/password-generator" class="compact-card"><span class="icon">🔒</span><div><div class="name">Password Gen</div><div class="sub">Strong Passwords</div></div></a>
             <a href="/diff-checker" class="compact-card"><span class="icon">🔄</span><div><div class="name">Diff Checker</div><div class="sub">Compare Text</div></div></a>
@@ -180,7 +191,7 @@
 
         <!-- 5. Student Tools -->
         <h2 class="category-title">🎓 Student Tools</h2>
-        <div class="compact-grid">
+        <div class="compact-grid tool-grid">
             <a href="/resume-maker" class="compact-card"><span class="icon">📝</span><div><div class="name">Resume Maker</div><div class="sub">12 Templates</div></div></a>
             <a href="/exam-marks-calculator" class="compact-card"><span class="icon">📝</span><div><div class="name">Marks Calculator</div><div class="sub">Negative Marking</div></div></a>
             <a href="/cgpa-calculator" class="compact-card"><span class="icon">🧮</span><div><div class="name">CGPA Calculator</div><div class="sub">Percentage</div></div></a>
@@ -188,7 +199,7 @@
 
         <!-- 6. International & Passport Tools -->
         <h2 class="category-title" style="color: #10b981; border-bottom-color: #10b981;">🌍 International & Passport Tools</h2>
-        <div class="compact-grid">
+        <div class="compact-grid tool-grid">
             <a href="/international/" class="compact-card view-all" style="border-color:#10b981; color:#10b981; background:#ecfdf5;"><span class="icon">🌍</span><div><div class="name">View All International Tools →</div></div></a>
             <a href="/international/us-passport-photo" class="compact-card"><span class="icon">🇺🇸</span><div><div class="name">US Passport</div><div class="sub">2x2 inch</div></div></a>
             <a href="/international/uk-visa-photo" class="compact-card"><span class="icon">🇬🇧</span><div><div class="name">UK Visa</div><div class="sub">3.5x4.5 cm</div></div></a>
@@ -241,5 +252,57 @@
         </div>
     </footer>
 
+    <!-- NAYA SEARCH BAR JAVASCRIPT -->
+    <script>
+        document.getElementById('toolSearch').addEventListener('input', function() {
+            let filter = this.value.toLowerCase().trim();
+            
+            // Saare category titles aur grids ko dhoondhein
+            let titles = document.querySelectorAll('.category-title');
+            let grids = document.querySelectorAll('.tool-grid');
+            let seoContent = document.querySelector('.content-section');
+
+            if (filter === '') {
+                // Agar search khali hai, toh sab kuch wapas dikha dein
+                titles.forEach(t => t.style.display = 'flex');
+                grids.forEach(g => g.style.display = 'grid');
+                if(seoContent) seoContent.style.display = 'block';
+                
+                // Saare cards ko wapas dikha dein
+                document.querySelectorAll('.compact-card').forEach(c => c.style.display = 'flex');
+            } else {
+                // Agar search active hai, toh SEO content hide kar dein
+                if(seoContent) seoContent.style.display = 'none';
+
+                // Har grid (category) ko check karein
+                grids.forEach((grid) => {
+                    let cards = grid.querySelectorAll('.compact-card');
+                    let hasMatch = false;
+
+                    cards.forEach((card) => {
+                        let text = card.textContent.toLowerCase();
+                        if (text.includes(filter)) {
+                            card.style.display = 'flex';
+                            hasMatch = true;
+                        } else {
+                            card.style.display = 'none';
+                        }
+                    });
+
+                    // Category title ko hide/show karein based on match
+                    let categoryTitle = grid.previousElementSibling;
+                    if (categoryTitle && categoryTitle.classList.contains('category-title')) {
+                        if (hasMatch) {
+                            categoryTitle.style.display = 'flex';
+                            grid.style.display = 'grid';
+                        } else {
+                            categoryTitle.style.display = 'none';
+                            grid.style.display = 'none';
+                        }
+                    }
+                });
+            }
+        });
+    </script>
 </body>
 </html>
