@@ -1,96 +1,67 @@
 ﻿<!DOCTYPE html>
-<html lang="hi">
+<html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Page not found - PixSathi. The page you are looking for may have been moved or removed. Browse our free online tools to find what you need.">
-<title>404 - à¤ªà¥‡à¤œ à¤¨à¤¹à¥€à¤‚ à¤®à¤¿à¤²à¤¾ | PixSathi</title>
-<link rel="stylesheet" href="/style.css">
-<script src="https://cdn.jsdelivr.net/npm/heic2any@0.0.4/dist/heic2any.min.js"></script>
-<script src="/heic-fix.js"></script>
-    <!-- HEIC Converter Library -->
-    <script src="https://cdn.jsdelivr.net/npm/heic2any@0.0.4/dist/heic2any.min.js"></script>
-    <!-- Universal HEIC Converter Script for All Pages -->
-    <script>
-        document.addEventListener('DOMContentLoaded', () => {
-            const inputs = document.querySelectorAll('input[type="file"]');
-            inputs.forEach(input => {
-                input.addEventListener('change', async (e) => {
-                    const files = Array.from(input.files);
-                    if (files.length === 0) return;
-                    
-                    let hasHeic = false;
-                    const dataTransfer = new DataTransfer();
-                    
-                    for (let file of files) {
-                        if (file.name.toLowerCase().endsWith('.heic') || file.type === 'image/heic') {
-                            hasHeic = true;
-                            try {
-                                const convertedBlob = await heic2any({ blob: file, toType: "image/jpeg", quality: 0.9 });
-                                const blob = Array.isArray(convertedBlob) ? convertedBlob[0] : convertedBlob;
-                                const newFile = new File([blob], file.name.replace(/\.heic$/i, '.jpg'), { type: "image/jpeg" });
-                                dataTransfer.items.add(newFile);
-                            } catch (error) {
-                                console.error("HEIC Error", error);
-                            }
-                        } else {
-                            dataTransfer.items.add(file);
-                        }
-                    }
-                    
-                    if (hasHeic) {
-                        e.stopImmediatePropagation(); 
-                        input.files = dataTransfer.files;
-                        input.dispatchEvent(new Event('change', { bubbles: true }));
-                    }
-                }, true); 
-            });
-        });
-    </script>
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "WebPage",
-  "name": "PixSathi - Free Online Tools",
-  "url": "https://www.pixsathi.in/",
-  "publisher": {
-    "@type": "Organization",
-    "name": "PixSathi",
-    "logo": {
-      "@type": "ImageObject",
-      "url": "https://www.pixsathi.in/favicon.ico"
-    }
-  }
-}
-</script>
-<link rel="canonical" href="https://www.pixsathi.in/404" />
-</head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Page Not Found - PixSathi</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif; background: #f5f5f7; color: #1d1d1f; display: flex; flex-direction: column; min-height: 100vh; }
+        
+        /* Header */
+        .header { background: linear-gradient(135deg, #4f46e5 0%, #7c3aed 100%); color: #ffffff; padding: 12px 20px; }
+        .header .container { max-width: 1100px; margin: 0 auto; display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
+        .logo { font-size: 18px; font-weight: 700; text-decoration: none; color: white; }
+        .nav { display: flex; gap: 5px; flex-wrap: wrap; }
+        .nav a { color: #ffffff; text-decoration: none; font-size: 13px; padding: 6px 12px; border-radius: 6px; background: rgba(255, 255, 255, 0.18); transition: background 0.2s; font-weight: 500; }
+        .nav a:hover { background: rgba(255, 255, 255, 0.32); }
 
+        /* Error Content */
+        .container { max-width: 600px; margin: 0 auto; padding: 40px 20px; text-align: center; flex: 1; }
+        .error-code { font-size: 100px; font-weight: 900; color: #f97316; line-height: 1; margin-bottom: 20px; }
+        h1 { font-size: 24px; color: #1d1d1f; margin-bottom: 10px; font-weight: 700; }
+        p { font-size: 16px; color: #475569; margin-bottom: 30px; line-height: 1.6; }
+        .btn { display: inline-block; background: #4f46e5; color: white; text-decoration: none; padding: 12px 24px; border-radius: 8px; font-weight: 600; font-size: 15px; transition: 0.2s; }
+        .btn:hover { background: #4338ca; }
+
+        /* Footer */
+        .footer { text-align: center; padding: 20px; color: #475569; font-size: 13px; border-top: 1px solid #e5e5ea; }
+        .footer a { color: #4f46e5; text-decoration: none; font-weight: 500; }
+    </style>
+</head>
 <body>
+
     <header class="header">
         <div class="container">
-            <div class="logo">ðŸ“¸ PixSathi</div>
-            <p class="tagline">Free Online Tools for Everyone - 100% Free - Private</p>
-            <nav class="nav" aria-label="Main navigation">
-                <a href="/">ðŸ  Home</a>
-                <a href="/exams/" style="background:#f59e0b;color:white;padding:4px 10px;border-radius:6px;font-weight:600;">🇮🇳 Indian Exams</a>
-                <a href="/international/" style="background:#10b981;color:white;padding:4px 10px;border-radius:6px;font-weight:600;">ðŸ› ï¸ International Tools</a>
-                <a href="/finance/" style="background:#10b981;color:white;padding:4px 10px;border-radius:6px;font-weight:600;">💰 Finance</a>
-                <a href="/blog/">ðŸ“ Blog</a>
-                <a href="/contact">📬 Contact</a>
+            <a href="/" class="logo">PixSathi</a>
+            <nav class="nav">
+                <a href="/">Home</a>
+                <a href="/exams/" style="background:#f59e0b;color:white;">Indian Exams</a>
+                <a href="/international/" style="background:#10b981;color:white;">International Tools</a>
+                <a href="/finance/" style="background:#10b981;color:white;">Finance</a>
+                <a href="/blog/">Blog</a>
+                <a href="/contact">Contact</a>
             </nav>
         </div>
     </header>
-    <div style="max-width: 1100px; margin: 15px auto 0; padding: 0 20px; text-align: left;" class="no-print">
-        <a href="/" style="display: inline-flex; align-items: center; background: #eef2ff; color: #4f46e5; padding: 8px 16px; border-radius: 20px; text-decoration: none; font-weight: 600; font-size: 14px; border: 1px solid #c7d2fe; transition: 0.2s;">
-            &#8592; Back to Home
-        </a>
+
+    <div class="container">
+        <div class="error-code">404</div>
+        <h1>Page Not Found</h1>
+        <p>The page you are looking for does not exist or has been moved to a new location.</p>
+        <a href="/" class="btn">← Back to Home</a>
     </div>
-<main class="container" style="text-align:center; padding: 60px 20px;">
-<h1 style="font-size: 80px; color: #ff6b35;">404</h1>
-<h2>à¤ªà¥‡à¤œ à¤¨à¤¹à¥€à¤‚ à¤®à¤¿à¤²à¤¾</h2>
-<p>à¤œà¥‹ à¤ªà¥‡à¤œ à¤†à¤ª à¤–à¥‹à¤œ à¤°à¤¹à¥‡ à¤¹à¥ˆà¤‚ à¤µà¥‹ à¤®à¥Œà¤œà¥‚à¤¦ à¤¨à¤¹à¥€à¤‚ à¤¹à¥ˆà¥¤</p>
-<p><a href="/" style="color: #ff6b35; font-weight: bold;">â† à¤¹à¥‹à¤®à¤ªà¥‡à¤œ à¤ªà¤° à¤µà¤¾à¤ªà¤¸ à¤œà¤¾à¤à¤‚</a></p>
-</main>
+
+    <footer class="footer">
+        <p>© 2026 PixSathi | Made for Everyone</p>
+        <p style="margin-top: 8px;">
+            <a href="/">Home</a> · 
+            <a href="/about">About</a> · 
+            <a href="/privacy-policy">Privacy</a> · 
+            <a href="/disclaimer">Disclaimer</a> · 
+            <a href="/contact">Contact</a>
+        </p>
+    </footer>
+
 </body>
 </html>
