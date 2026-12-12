@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+﻿<!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
@@ -143,29 +143,29 @@
 
         const styles = [
             // --- 1. Standard Fonts ---
-            { name: "Bold Serif", map: createMap("𝐚𝐛𝐜𝐝𝐞𝐟𝐠𝐡𝐢𝐣𝐤𝐥𝐦𝐧𝐨𝐩𝐪𝐫𝐬𝐭𝐮𝐯𝐰𝐱𝐲𝐳", "𝐀𝐁𝐂𝐃𝐄𝐅𝐆𝐇𝐈𝐉𝐊𝐋𝐌𝐍𝐎𝐏𝐐𝐑𝐒𝐓𝐔𝐕𝐖𝐗𝐘𝐙") },
-            { name: "Italic Serif", map: createMap("𝑎𝑏𝑐𝑑𝑒𝑓𝑔ℎ𝑖𝑗𝑘𝑙𝑚𝑛𝑜𝑝𝑞𝑟𝑠𝑡𝑢𝑣𝑤𝑥𝑦𝑧", "𝐴𝐵𝐶𝐷𝐸𝐹𝐺𝐻𝐼𝐽𝐾𝐿𝑀𝑁𝑂𝑃𝑄𝑅𝑆𝑇𝑈𝑉𝑊𝑋𝑌𝑍") },
-            { name: "Bold Italic", map: createMap("𝒂𝒃𝒄𝒅𝒆𝒇𝒈𝒉𝒊𝒋𝒌𝒍𝒎𝒏𝒐𝒑𝒒𝒓𝒔𝒕𝒖𝒗𝒘𝒙𝒚𝒛", "𝑨𝑩𝑪𝑫𝑬𝑭𝑮𝑯𝑰𝑱𝑲𝑳𝑴𝑵𝑶𝑷𝑸𝑹𝑺𝑻𝑼𝑽𝑾𝑿𝒀𝒁") },
-            { name: "Script (Cursive)", map: createMap("𝒶𝒷𝒸𝒹ℯ𝒻ℊ𝒽𝒾𝒿𝓀𝓁𝓂𝓃ℴ𝓅𝓆𝓇𝓈𝓉𝓊𝓋𝓌𝓍𝓎𝓏", "𝒜ℬ𝒞𝒟ℰℱ𝒢ℋℐ𝒥𝒦ℒℳ𝒩𝒪𝒫𝒬ℛ𝒮𝒯𝒰𝒱𝒲𝒳𝒴𝒵") },
-            { name: "Bold Script", map: createMap("𝓪𝓫𝓬𝓭𝓮𝓯𝓰𝓱𝓲𝓳𝓴𝓵𝓶𝓷𝓸𝓹𝓺𝓻𝓼𝓽𝓾𝓿𝔀𝔁𝔂𝔃", "𝓐𝓑𝓒𝓓𝓔𝓕𝓖𝓗𝓘𝓙𝓚𝓛𝓜𝓝𝓞𝓟𝓠𝓡𝓢𝓣𝓤𝓥𝓦𝓧𝓨𝓩") },
-            { name: "Fraktur (Gothic)", map: createMap("𝔞𝔟𝔠𝔡𝔢𝔣𝔤𝔥𝔦𝔧𝔨𝔩𝔪𝔫𝔬𝔭𝔮𝔯𝔰𝔱𝔲𝔳𝔴𝔵𝔶𝔷", "𝔄𝔅ℭ𝔇𝔈𝔉𝔊ℌℑ𝔍𝔎𝔏𝔐𝔑𝔒𝔓𝔔ℜ𝔖𝔗𝔘𝔙𝔚𝔛𝔜ℨ") },
-            { name: "Bold Fraktur", map: createMap("𝖆𝖇𝖈𝖉𝖊𝖋𝖌𝖍𝖎𝖏𝖐𝖑𝖒𝖓𝖔𝖕𝖖𝖗𝖘𝖙𝖚𝖛𝖜𝖝𝖞𝖟", "𝕬𝕭𝕮𝕯𝕰𝕱𝕲𝕳𝕴𝕵𝕶𝕷𝕸𝕹𝕺𝕻𝕼𝕽𝕾𝕿𝖀𝖁𝖂𝖃𝖄𝖅") },
-            { name: "Double Struck", map: createMap("𝕒𝕓𝕔𝕕𝕖𝕗𝕘𝕙𝕚𝕛𝕜𝕝𝕞𝕟𝕠𝕡𝕢𝕣𝕤𝕥𝕦𝕧𝕨𝕩𝕪𝕫", "𝔸𝔹ℂ𝔻𝔼𝔽𝔾ℍ𝕀𝕁𝕂𝕃𝕄ℕ𝕆ℙℚℝ𝕊𝕋𝕌𝕍𝕎𝕏𝕐ℤ") },
-            { name: "Sans-Serif", map: createMap("𝖺𝖻𝖼𝖽𝖾𝖿𝗀𝗁𝗂𝗃𝗄𝗅𝗆𝗇𝗈𝗉𝗊𝗋𝗌𝗍𝗎𝗏𝗐𝗑𝗒𝗓", "𝖠𝖡𝖢𝖣𝖤𝖥𝖦𝖧𝖨𝖩𝖪𝖫𝖬𝖭𝖮𝖯𝖰𝖱𝖲𝖳𝖴𝖵𝖶𝖷𝖸𝖹") },
-            { name: "Sans-Serif Bold", map: createMap("𝗮𝗯𝗰𝗱𝗲𝗳𝗴𝗵𝗶𝗷𝗸𝗹𝗺𝗻𝗼𝗽𝗾𝗿𝘀𝘁𝘂𝘃𝘄𝘅𝘆𝘇", "𝗔𝗕𝗖𝗗𝗘𝗙𝗚𝗛𝗜𝗝𝗞𝗟𝗠𝗡𝗢𝗣𝗤𝗥𝗦𝗧𝗨𝗩𝗪𝗫𝗬𝗭") },
-            { name: "Sans-Serif Italic", map: createMap("𝘢𝘣𝘤𝘥𝘦𝘧𝘨𝘩𝘪𝘫𝘬𝘭𝘮𝘯𝘰𝘱𝘲𝘳𝘴𝘵𝘶𝘷𝘸𝘹𝘺𝘻", "𝘈𝘉𝘊𝘋𝘌𝘍𝘎𝘏𝘐𝘑𝘒𝘓𝘔𝘕𝘖𝘗𝘘𝘙𝘚𝘛𝘜𝘝𝘞𝘟𝘠𝘡") },
-            { name: "Monospace", map: createMap("𝚊𝚋𝚌𝚍𝚎𝚏𝚐𝚑𝚒𝚓𝚔𝚕𝚖𝚗𝚘𝚙𝚚𝚛𝚜𝚝𝚞𝚟𝚠𝚡𝚢𝚣", "𝙰𝙱𝙲𝙳𝙴𝙵𝙶𝙷𝙸𝙹𝙺𝙻𝙼𝙽𝙾𝙿𝚀𝚁𝚂𝚃𝚄𝚅𝚆𝚇𝚈𝚉") },
-            { name: "Upside Down", map: { 'a':'ɐ', 'b':'q', 'c':'ɔ', 'd':'p', 'e':'ǝ', 'f':'ɟ', 'g':'ƃ', 'h':'ɥ', 'i':'ᴉ', 'j':'ɾ', 'k':'ʞ', 'l':'l', 'm':'ɯ', 'n':'u', 'o':'o', 'p':'d', 'q':'b', 'r':'ɹ', 's':'s', 't':'ʇ', 'u':'n', 'v':'ʌ', 'w':'ʍ', 'x':'x', 'y':'ʎ', 'z':'z', 'A':'∀', 'B':'𐐒', 'C':'Ɔ', 'D':'◖', 'E':'Ǝ', 'F':'Ⅎ', 'G':'⅁', 'H':'H', 'I':'I', 'J':'ſ', 'K':'ʞ', 'L':'˥', 'M':'W', 'N':'N', 'O':'O', 'P':'Ԁ', 'Q':'Ό', 'R':'ᴚ', 'S':'S', 'T':'⊥', 'U':'∩', 'V':'Λ', 'W':'M', 'X':'X', 'Y':'⅄', 'Z':'Z' }, reverse: true },
+            { name: "Bold Serif", map: createMap("", "") },
+            { name: "Italic Serif", map: createMap("ℎ", "") },
+            { name: "Bold Italic", map: createMap("", "") },
+            { name: "Script (Cursive)", map: createMap("ℯℊℴ", "ℬℰℱℋℐℒℳℛ") },
+            { name: "Bold Script", map: createMap("", "") },
+            { name: "Fraktur (Gothic)", map: createMap("", "ℭℌℑℜℨ") },
+            { name: "Bold Fraktur", map: createMap("", "") },
+            { name: "Double Struck", map: createMap("", "ℂℍℕℙℚℝℤ") },
+            { name: "Sans-Serif", map: createMap("", "") },
+            { name: "Sans-Serif Bold", map: createMap("", "") },
+            { name: "Sans-Serif Italic", map: createMap("", "") },
+            { name: "Monospace", map: createMap("", "") },
+            { name: "Upside Down", map: { 'a':'ɐ', 'b':'q', 'c':'ɔ', 'd':'p', 'e':'ǝ', 'f':'ɟ', 'g':'ƃ', 'h':'ɥ', 'i':'ᴉ', 'j':'ɾ', 'k':'ʞ', 'l':'l', 'm':'ɯ', 'n':'u', 'o':'o', 'p':'d', 'q':'b', 'r':'ɹ', 's':'s', 't':'ʇ', 'u':'n', 'v':'ʌ', 'w':'ʍ', 'x':'x', 'y':'ʎ', 'z':'z', 'A':'∀', 'B':'', 'C':'Ɔ', 'D':'◖', 'E':'Ǝ', 'F':'Ⅎ', 'G':'⅁', 'H':'H', 'I':'I', 'J':'ſ', 'K':'ʞ', 'L':'˥', 'M':'W', 'N':'N', 'O':'O', 'P':'Ԁ', 'Q':'Ό', 'R':'ᴚ', 'S':'S', 'T':'⊥', 'U':'∩', 'V':'Λ', 'W':'M', 'X':'X', 'Y':'⅄', 'Z':'Z' }, reverse: true },
 
             // --- 2. Aesthetic & Shapes ---
             { name: "Aesthetic Fullwidth", map: createMap("ａｂｃｄｅｆｇｈｉｊｋｌｍｎｏｐｑｒｓｔｕｖｗｘｙｚ", "ＡＢＣＤＥＦＧＨＩＪＫＬＭＮＯＰＱＲＳＴＵＶＷＸＹＺ") },
             { name: "Small Caps", map: createMap("ᴀʙᴄᴅᴇꜰɢʜɪᴊᴋʟᴍɴᴏᴘQʀꜱᴛᴜᴠᴡxʏᴢ") },
             { name: "Circled", map: createMap("ⓐⓑⓒⓓⓔⓕⓖⓗⓘⓙⓚⓛⓜⓝⓞⓟⓠⓡⓢⓣⓤⓥⓦⓧⓨⓩ", "ⒶⒷⒸⒹⒺⒻⒼⒽⒾⒿⓀⓁⓂⓃⓄⓅⓆⓇⓈⓉⓊⓋⓌⓍⓎⓏ") },
-            { name: "Negative Circled", map: createMap("🅐🅑🅒🅓🅔🅕🅖🅗🅘🅙🅚🅛🅜🅝🅞🅟🅠🅡🅢🅣🅤🅥🅦🅧🅨🅩") },
-            { name: "Squared", map: createMap("🄰🄱🄲🄳🄴🄵🄶🄷🄸🄹🄺🄻🄼🄽🄾🄿🅀🅁🅂🅃🅄🅅🅆🅇🅈🅉") },
-            { name: "Negative Squared", map: createMap("🅰🅱🅲🅳🅴🅵🅶🅷🅸🅹🅺🅻🅼🅽🅾🅿🆀🆁🆂🆃🆄🆅🆆🆇🆈🆉") },
+            { name: "Negative Circled", map: createMap("") },
+            { name: "Squared", map: createMap("") },
+            { name: "Negative Squared", map: createMap("") },
             { name: "Parenthesized", map: createMap("⒜⒝⒞⒟⒠⒡⒢⒣⒤⒥⒦⒧⒨⒩⒪⒫⒬⒭⒮⒯⒰⒱⒲⒳⒴⒵") },
-            { name: "Regional Indicator", map: createMap("🇦🇧🇨🇩🇪🇫🇬🇭🇮🇯🇰🇱🇲🇳🇴🇵🇶🇷🇸🇹🇺🇻🇼🇽🇾🇿") },
+            { name: "Regional Indicator", map: createMap("") },
             { name: "Superscript", map: createMap("ᵃᵇᶜᵈᵉᶠᵍʰⁱʲᵏˡᵐⁿᵒᵖQʳˢᵗᵘᵛʷˣʸᶻ") },
             { name: "Subscript", map: createMap("ₐ♭꜀ᵈₑᶠᵍₕᵢⱼₖₗₘₙₒₚQᵣₛₜᵤᵥwₓᵧz") },
             { name: "Greek Letters", map: { 'a':'α', 'b':'β', 'c':'ς', 'd':'δ', 'e':'ε', 'f':'ƒ', 'g':'g', 'h':'h', 'i':'ι', 'j':'j', 'k':'κ', 'l':'λ', 'm':'μ', 'n':'η', 'o':'σ', 'p':'ρ', 'q':'q', 'r':'я', 's':'s', 't':'τ', 'u':'υ', 'v':'ν', 'w':'ω', 'x':'χ', 'y':'γ', 'z':'z' } },
@@ -189,9 +189,9 @@
             { name: "Sparkles ✨", customFn: symSparkles },
             { name: "Flower Mix ✿", customFn: symFlower },
             { name: "Arrow Mix ➤", customFn: symArrow },
-            { name: "Crown (FF Style) 👑", customFn: symCrown },
+            { name: "Crown (FF Style) ", customFn: symCrown },
             { name: "Sword (PUBG Style) ⚔️", customFn: symSword },
-            { name: "Fire Mix 🔥", customFn: symFlame },
+            { name: "Fire Mix ", customFn: symFlame },
             { name: "Moon Mix ☾", customFn: symMoon },
             { name: "Diamond ♦", customFn: symDiamond },
             
@@ -203,10 +203,10 @@
             { name: "❥H❥e❥a❥r❥t❥", customFn: wrapHeart },
             
             // --- 6. Bold + Symbols Mixed ---
-            { name: "Bold + Heart", map: createMap("𝐚♡𝐛♡𝐜♡𝐝♡𝐞♡𝐟♡𝐠♡𝐡♡𝐢♡𝐣♡𝐤♡𝐥♡𝐦♡𝐧♡𝐨♡𝐩♡𝐪♡𝐫♡𝐬♡𝐭♡𝐮♡𝐯♡𝐰♡𝐱♡𝐲♡𝐳♡", "𝐀♡𝐁♡𝐂♡𝐃♡𝐄♡𝐅♡𝐆♡𝐇♡𝐈♡𝐉♡𝐊♡𝐋♡𝐌♡𝐍♡𝐎♡𝐏♡𝐐♡𝐑♡𝐒♡𝐓♡𝐔♡𝐕♡𝐖♡𝐗♡𝐘♡𝐙♡") },
-            { name: "Script + Star", map: createMap("𝒶★𝒷★𝒸★𝒹★ℯ★𝒻★ℊ★𝒽★𝒾★𝒿★𝓀★𝓁★𝓂★𝓃★ℴ★𝓅★𝓆★𝓇★𝓈★𝓉★𝓊★𝓋★𝓌★𝓍★𝓎★𝓏★", "𝒜★ℬ★𝒞★𝒟★ℰ★ℱ★𝒢★ℋ★ℐ★𝒥★𝒦★ℒ★ℳ★𝒩★𝒪★𝒫★𝒬★ℛ★𝒮★𝒯★𝒰★𝒱★𝒲★𝒳★𝒴★𝒵★") },
-            { name: "Sans + Sparkles", map: createMap("𝗮✨𝗯✨𝗰✨𝗱✨𝗲✨𝗳✨𝗴✨𝗵✨𝗶✨𝗷✨𝗸✨𝗹✨𝗺✨𝗻✨𝗼✨𝗽✨𝗾✨𝗿✨𝘀✨𝘁✨𝘂✨𝘃✨𝘄✨𝘅✨𝘆✨𝘇✨", "𝗔✨𝗕✨𝗖✨𝗗✨𝗘✨𝗙✨𝗚✨𝗛✨𝗜✨𝗝✨𝗞✨𝗟✨𝗠✨𝗡✨𝗢✨𝗣✨𝗤✨𝗥✨𝗦✨𝗧✨𝗨✨𝗩✨𝗪✨𝗫✨𝗬✨𝗭✨") },
-            { name: "Gothic + Swords", map: createMap("𝔞⚔️𝔟⚔️𝔠⚔️𝔡⚔️𝔢⚔️𝔣⚔️𝔤⚔️𝔥⚔️𝔦⚔️𝔧⚔️𝔨⚔️𝔩⚔️𝔪⚔️𝔫⚔️𝔬⚔️𝔭⚔️𝔮⚔️𝔯⚔️𝔰⚔️𝔱⚔️𝔲⚔️𝔳⚔️𝔴⚔️𝔵⚔️𝔶⚔️𝔷⚔️", "𝔄⚔️𝔅⚔️ℭ⚔️𝔇⚔️𝔈⚔️𝔉⚔️𝔊⚔️ℌ⚔️ℑ⚔️𝔍⚔️𝔎⚔️𝔏⚔️𝔐⚔️𝔑⚔️𝔒⚔️𝔓⚔️𝔔⚔️ℜ⚔️𝔖⚔️𝔗⚔️𝔘⚔️𝔙⚔️𝔚⚔️𝔛⚔️𝔜⚔️ℨ⚔️") }
+            { name: "Bold + Heart", map: createMap("♡♡♡♡♡♡♡♡♡♡♡♡♡♡♡♡♡♡♡♡♡♡♡♡♡♡", "♡♡♡♡♡♡♡♡♡♡♡♡♡♡♡♡♡♡♡♡♡♡♡♡♡♡") },
+            { name: "Script + Star", map: createMap("★★★★ℯ★★ℊ★★★★★★★★ℴ★★★★★★★★★★★★", "★ℬ★★★ℰ★ℱ★★ℋ★ℐ★★★ℒ★ℳ★★★★★ℛ★★★★★★★★★") },
+            { name: "Sans + Sparkles", map: createMap("✨✨✨✨✨✨✨✨✨✨✨✨✨✨✨✨✨✨✨✨✨✨✨✨✨✨", "✨✨✨✨✨✨✨✨✨✨✨✨✨✨✨✨✨✨✨✨✨✨✨✨✨✨") },
+            { name: "Gothic + Swords", map: createMap("⚔️⚔️⚔️⚔️⚔️⚔️⚔️⚔️⚔️⚔️⚔️⚔️⚔️⚔️⚔️⚔️⚔️⚔️⚔️⚔️⚔️⚔️⚔️⚔️⚔️⚔️", "⚔️⚔️ℭ⚔️⚔️⚔️⚔️⚔️ℌ⚔️ℑ⚔️⚔️⚔️⚔️⚔️⚔️⚔️⚔️⚔️ℜ⚔️⚔️⚔️⚔️⚔️⚔️⚔️⚔️ℨ⚔️") }
         ];
 
         function generateText() {

@@ -643,7 +643,7 @@ body {
         <a href="/" style="text-decoration:none;color:inherit;"><div class="logo">PixSathi Finance</div></a>
         <p class="tagline">Free Online Financial Calculators</p>
         <nav class="main-nav">
-            <a href="/" style="background:#10b981;color:white;padding:5px 12px;border-radius:6px;font-weight:600;">🔧 All Tools</a>
+            <a href="/" style="background:#10b981;color:white;padding:5px 12px;border-radius:6px;font-weight:600;"> All Tools</a>
             <a href="/finance/index">Home</a>
             <a href="/finance/emi-calculator">EMI</a>
             <a href="/finance/sip-calculator">SIP</a>
@@ -832,7 +832,7 @@ function calculateEMI() {
 
         ${scheduleHTML}
 
-        <p class="note">💡 Tip: A higher down payment or shorter tenure reduces total interest.</p>
+        <p class="note"> Tip: A higher down payment or shorter tenure reduces total interest.</p>
 
         <a href="/finance/index" class="back-link">← Back to Home</a>
     `;
@@ -883,7 +883,7 @@ function calculateGST() {
             </div>
         </div>
 
-        <p class="note">💡 Tip: GST rates in India are 5%, 12%, 18%, and 28%.</p>
+        <p class="note"> Tip: GST rates in India are 5%, 12%, 18%, and 28%.</p>
 
         <a href="/finance/index" class="back-link">← Back to Home</a>
     `;
@@ -937,7 +937,7 @@ function calculateSIP() {
             </div>
         </div>
 
-        <p class="note">💡 Tip: The longer you stay invested in SIP, the more you benefit from compounding.</p>
+        <p class="note"> Tip: The longer you stay invested in SIP, the more you benefit from compounding.</p>
 
         <a href="/finance/index" class="back-link">← Back to Home</a>
     `;
@@ -989,7 +989,7 @@ function calculateFD() {
             </div>
         </div>
 
-        <p class="note">💡 Tip: FD interest is taxable. TDS applies if interest exceeds ₹40,000 per year.</p>
+        <p class="note"> Tip: FD interest is taxable. TDS applies if interest exceeds ₹40,000 per year.</p>
 
         <a href="/finance/index" class="back-link">← Back to Home</a>
     `;
@@ -1087,7 +1087,7 @@ function calculateSalary() {
             </table>
         </div>
 
-        <p class="note">💡 Tip: Tax is calculated using the New Regime with ₹75,000 standard deduction. Verify PF and other deductions from your salary slip.</p>
+        <p class="note"> Tip: Tax is calculated using the New Regime with ₹75,000 standard deduction. Verify PF and other deductions from your salary slip.</p>
 
         <a href="/finance/index" class="back-link">← Back to Home</a>
     `;
@@ -1298,7 +1298,7 @@ function calculateLoanEligibility() {
             </div>
         </div>
 
-        <p class="note">💡 Your FOIR for this loan type is <strong>${(foir * 100)}%</strong>. Existing EMIs of ${formatINR(existingEmi)} have been deducted.</p>
+        <p class="note"> Your FOIR for this loan type is <strong>${(foir * 100)}%</strong>. Existing EMIs of ${formatINR(existingEmi)} have been deducted.</p>
         ${tenureWarning}
 
         <a href="/finance/index" class="back-link">← Back to Home</a>
@@ -1360,8 +1360,8 @@ function calculateGratuity() {
             </div>
         </div>
 
-        <p class="note">💡 Gratuity up to ₹20 lakh is tax-exempt. Amount above ₹20 lakh is taxable.</p>
-        <p class="note">📊 Formula: (15 × ₹${lastSalary.toLocaleString('en-IN')} × ${roundedYears}) / 26 = ${formatINR(gratuity)}</p>
+        <p class="note"> Gratuity up to ₹20 lakh is tax-exempt. Amount above ₹20 lakh is taxable.</p>
+        <p class="note"> Formula: (15 × ₹${lastSalary.toLocaleString('en-IN')} × ${roundedYears}) / 26 = ${formatINR(gratuity)}</p>
 
         <a href="/finance/index" class="back-link">← Back to Home</a>
     `;
@@ -1447,8 +1447,8 @@ function calculateInsurance() {
             </div>
         </div>
 
-        <p class="note">💡 This is an indicative estimate. Actual premium depends on your medical history, the insurer, and policy terms.</p>
-        <p class="note">📊 Cover = (Income × 15) + Loans + Child Education − Savings</p>
+        <p class="note"> This is an indicative estimate. Actual premium depends on your medical history, the insurer, and policy terms.</p>
+        <p class="note"> Cover = (Income × 15) + Loans + Child Education − Savings</p>
 
         <a href="/finance/index" class="back-link">← Back to Home</a>
     `;
@@ -1536,8 +1536,8 @@ function calculateNPS() {
             </div>
         </div>
 
-        <p class="note">💡 Pension is estimated at 6% annuity rate. Actual rates vary by insurer and annuity option.</p>
-        <p class="note">📊 Tax benefit: Additional ₹50,000 deduction under Section 80CCD(1B) in Old Regime.</p>
+        <p class="note"> Pension is estimated at 6% annuity rate. Actual rates vary by insurer and annuity option.</p>
+        <p class="note"> Tax benefit: Additional ₹50,000 deduction under Section 80CCD(1B) in Old Regime.</p>
 
         <a href="/finance/index" class="back-link">← Back to Home</a>
     `;
@@ -1625,7 +1625,7 @@ function calculateSWP() {
 
         ${statusMsg}
 
-        <p class="note">📊 Initial Investment: ${formatINR(investment)} | Monthly Withdrawal: ${formatINR(monthlyWithdrawal)} | Expected Return: ${annualReturn}%</p>
+        <p class="note"> Initial Investment: ${formatINR(investment)} | Monthly Withdrawal: ${formatINR(monthlyWithdrawal)} | Expected Return: ${annualReturn}%</p>
 
         <a href="/finance/index" class="back-link">← Back to Home</a>
     `;
@@ -1679,8 +1679,8 @@ function calculateLumpsum() {
             </div>
         </div>
 
-        <p class="note">💡 Your money grows <strong>${growthMultiple.toFixed(2)}x</strong> in ${years} years at ${annualReturn}% annual return.</p>
-        <p class="note">📊 Formula: ${formatINR(amount)} × (1 + ${annualReturn}%)^${years} = ${formatINR(maturity)}</p>
+        <p class="note"> Your money grows <strong>${growthMultiple.toFixed(2)}x</strong> in ${years} years at ${annualReturn}% annual return.</p>
+        <p class="note"> Formula: ${formatINR(amount)} × (1 + ${annualReturn}%)^${years} = ${formatINR(maturity)}</p>
         <p class="note">⚠️ Returns are market-linked and not guaranteed. This is an estimate.</p>
 
         <a href="/finance/index" class="back-link">← Back to Home</a>
@@ -1732,8 +1732,8 @@ function calculateCAGR() {
             </div>
         </div>
 
-        <p class="note">💡 Your investment grew at an average rate of <strong>${cagr.toFixed(2)}% per year</strong> over ${years} years.</p>
-        <p class="note">📊 Formula: [(${formatINR(final)} / ${formatINR(initial)})^(1/${years}) − 1] × 100 = ${cagr.toFixed(2)}%</p>
+        <p class="note"> Your investment grew at an average rate of <strong>${cagr.toFixed(2)}% per year</strong> over ${years} years.</p>
+        <p class="note"> Formula: [(${formatINR(final)} / ${formatINR(initial)})^(1/${years}) − 1] × 100 = ${cagr.toFixed(2)}%</p>
 
         <a href="/finance/index" class="back-link">← Back to Home</a>
     `;
@@ -1795,8 +1795,8 @@ function calculatePPF() {
             </div>
         </div>
 
-        <p class="note">💡 Tax-free returns: Investment + Interest + Maturity all exempt under EEE.</p>
-        <p class="note">📊 Investment under Section 80C eligible for deduction up to ₹1.5 lakh (Old Regime).</p>
+        <p class="note"> Tax-free returns: Investment + Interest + Maturity all exempt under EEE.</p>
+        <p class="note"> Investment under Section 80C eligible for deduction up to ₹1.5 lakh (Old Regime).</p>
         <p class="note">⚠️ PPF interest rates are revised quarterly. Rate used: ${annualRate}%</p>
 
         <a href="/finance/index" class="back-link">← Back to Home</a>
@@ -1871,8 +1871,8 @@ function calculateHRA() {
             </table>
         </div>
 
-        <p class="note">💡 Available only under the Old Tax Regime.</p>
-        <p class="note">📊 If annual rent exceeds ₹1,00,000, landlord's PAN is required.</p>
+        <p class="note"> Available only under the Old Tax Regime.</p>
+        <p class="note"> If annual rent exceeds ₹1,00,000, landlord's PAN is required.</p>
 
         <a href="/finance/index" class="back-link">← Back to Home</a>
     `;
@@ -1932,8 +1932,8 @@ function calculateRD() {
             </div>
         </div>
 
-        <p class="note">💡 Monthly deposit of ${formatINR(monthly)} for ${months} months at ${annualRate}% p.a.</p>
-        <p class="note">📊 Interest is compounded quarterly. Actual rates may vary by bank.</p>
+        <p class="note"> Monthly deposit of ${formatINR(monthly)} for ${months} months at ${annualRate}% p.a.</p>
+        <p class="note"> Interest is compounded quarterly. Actual rates may vary by bank.</p>
         <p class="note">⚠️ Interest is taxable. TDS applies if annual interest exceeds ₹40,000.</p>
 
         <a href="/finance/index" class="back-link">← Back to Home</a>
@@ -2011,8 +2011,8 @@ function calculateCompoundInterest() {
             </table>
         </div>
 
-        <p class="note">💡 Compounding ${freqNames[n].toLowerCase()} gives you ${formatINR(difference)} more than simple interest.</p>
-        <p class="note">📊 Formula: ${formatINR(principal)} × (1 + ${annualRate}%/${n})^(${n}×${years}) = ${formatINR(maturity)}</p>
+        <p class="note"> Compounding ${freqNames[n].toLowerCase()} gives you ${formatINR(difference)} more than simple interest.</p>
+        <p class="note"> Formula: ${formatINR(principal)} × (1 + ${annualRate}%/${n})^(${n}×${years}) = ${formatINR(maturity)}</p>
 
         <a href="/finance/index" class="back-link">← Back to Home</a>
     `;
