@@ -3,7 +3,11 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="google-site-verification" content="tlzrOaoU-WR5NCPKOZP6TkNLgj0IyDJJ8ccoMWkeKhY" />
+    <title>PDF Merger Free Online - Combine PDF Files | PixSathi</title>
+    <meta name="description" content="Merge multiple PDF files into one free. No signup, no watermark, 100% private. Works in your browser.">
+    <meta name="keywords" content="PDF merger, merge PDF, combine PDF, join PDF files, PDF merger online free">
+    <link rel="canonical" href="https://www.pixsathi.in/pdf-merger">
+    
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-L5K09RC5D2"></script>
     <script>
       window.dataLayer = window.dataLayer || [];
@@ -11,304 +15,192 @@
       gtag('js', new Date());
       gtag('config', 'G-L5K09RC5D2');
     </script>
-    <title>PDF Merger Free Online - Combine PDF Files | PixSathi</title>
-    <meta name="description" content="Merge multiple PDF files into one free. No signup, no watermark, 100% private. Works in your browser.">
-    <meta name="keywords" content="PDF merger, merge PDF, combine PDF, join PDF files, PDF merger online free">
-    <link rel="canonical" href="https://www.pixsathi.in/pdf-merger">
-    <link rel="stylesheet" href="/style.css">
+
     <style>
-        .back-btn { display: inline-block; margin-bottom: 15px; padding: 8px 16px; background: #eef2ff; color: #4f46e5; border-radius: 20px; text-decoration: none; font-size: 13px; font-weight: 600; transition: all 0.2s; }
-        .back-btn:hover { background: #4f46e5; color: white; }
-        .tool-box { background: #f8f9ff; border: 2px dashed #4f46e5; border-radius: 12px; padding: 24px; text-align: center; margin: 20px 0; }
-        .tool-box input[type="file"] { display: block; margin: 0 auto 15px; padding: 10px; border: 1px solid #ddd; border-radius: 8px; background: white; width: 100%; max-width: 400px; }
-        .tool-box button { background: #4f46e5; color: white; border: none; padding: 12px 30px; border-radius: 8px; font-size: 14px; font-weight: 600; cursor: pointer; }
-        .tool-box button:hover { background: #4338ca; }
-        .tool-box button:disabled { opacity: 0.5; cursor: not-allowed; }
-        .file-list { margin: 15px 0; text-align: left; max-width: 500px; margin-left: auto; margin-right: auto; }
-        .file-item { background: white; border: 1px solid #e5e5ea; border-radius: 6px; padding: 8px 12px; margin-bottom: 6px; display: flex; align-items: center; gap: 10px; font-size: 13px; }
-        .file-item .icon { font-size: 18px; }
-        .file-item .name { flex: 1; color: #1d1d1f; }
-        .file-item .size { color: #475569; font-size: 11px; }
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif; background: #f5f5f7; color: #1d1d1f; line-height: 1.5; font-size: 14px; }
+        
+        /* Header */
+        .header { background: linear-gradient(135deg, #4f46e5 0%, #7c3aed 100%); color: #ffffff; padding: 10px 20px; }
+        .header .container { max-width: 1100px; margin: 0 auto; display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
+        .logo { font-size: 16px; font-weight: 700; margin: 0; }
+        .nav { display: flex; gap: 5px; flex-wrap: wrap; }
+        .nav a { color: #ffffff; text-decoration: none; font-size: 12px; padding: 5px 10px; border-radius: 6px; background: rgba(255, 255, 255, 0.18); transition: background 0.2s; font-weight: 500; }
+        .nav a:hover { background: rgba(255, 255, 255, 0.32); }
+
+        /* Main Layout */
+        .container { max-width: 900px; margin: 0 auto; padding: 20px; }
+        .page-title { font-size: 24px; color: #1d1d1f; margin: 10px 0 20px; font-weight: 800; text-align: center; }
+        
+        /* Tool Box */
+        .tool-box { background: #ffffff; border-radius: 12px; padding: 30px; box-shadow: 0 4px 15px rgba(0,0,0,0.05); margin-bottom: 30px; text-align: center; }
+        .upload-area { border: 2px dashed #cbd5e1; border-radius: 10px; padding: 30px; cursor: pointer; transition: 0.2s; margin-bottom: 20px; background: #f8fafc; }
+        .upload-area:hover { border-color: #4f46e5; background: #eef2ff; }
+        
+        .file-list { margin: 15px auto; text-align: left; max-width: 500px; }
+        .file-item { background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 6px; padding: 10px 15px; margin-bottom: 8px; display: flex; align-items: center; gap: 10px; font-size: 13px; }
+        .file-item .name { flex: 1; color: #1d1d1f; font-weight: 500; }
+        .file-item .size { color: #64748b; font-size: 12px; }
         .file-item .remove { background: #ef4444; color: white; border: none; padding: 4px 8px; border-radius: 4px; cursor: pointer; font-size: 11px; }
-        .preview-box { margin-top: 20px; text-align: center; }
-        .download-btn { display: inline-block; background: #10b981; color: white; padding: 12px 30px; border-radius: 8px; text-decoration: none; font-weight: 600; margin-top: 15px; font-size: 14px; }
+        
+        .btn { background: #4f46e5; color: white; border: none; padding: 12px 20px; border-radius: 8px; font-size: 15px; font-weight: 600; cursor: pointer; width: 100%; transition: 0.2s; margin-top: 10px; }
+        .btn:hover { background: #4338ca; }
+        .btn:disabled { background: #a5b4fc; cursor: not-allowed; }
+        
+        .status-box { margin-top: 15px; padding: 15px; background: #eef2ff; border-radius: 8px; color: #4f46e5; font-weight: 600; display: none; }
+        .download-btn { display: none; background: #10b981; color: white; text-decoration: none; padding: 12px 30px; border-radius: 8px; font-weight: 600; margin-top: 15px; display: inline-block; }
         .download-btn:hover { background: #059669; }
-        .status-box { margin-top: 15px; padding: 15px; background: #eef2ff; border-radius: 10px; font-size: 14px; color: #4f46e5; font-weight: 600; }
+
+        /* SEO Content */
+        .content-section { background: #ffffff; border-radius: 12px; padding: 30px; box-shadow: 0 1px 3px rgba(0,0,0,0.05); line-height: 1.7; color: #334155; }
+        .content-section h2 { font-size: 20px; color: #1d1d1f; margin: 25px 0 10px; font-weight: 700; }
+        .content-section h3 { font-size: 16px; color: #1d1d1f; margin: 20px 0 8px; font-weight: 600; }
+        .content-section p { font-size: 14px; margin-bottom: 15px; }
+        .content-section ul { margin: 10px 0 20px 20px; font-size: 14px; }
+        .content-section li { margin-bottom: 6px; }
+
+        /* Footer */
+        .footer { text-align: center; padding: 20px; color: #475569; font-size: 12px; border-top: 1px solid #e5e5ea; margin-top: 40px; }
+        .footer a { color: #4f46e5; text-decoration: none; font-weight: 500; }
+
+        /* Mobile */
+        @media (max-width: 600px) {
+            .header .container { flex-direction: column; text-align: center; }
+            .tool-box { padding: 20px; }
+        }
     </style>
-
-
-
-
-    <!-- HEIC Converter Library -->
-    
-    <!-- Universal HEIC Converter Script for All Pages -->
-    <script>
-        document.addEventListener('DOMContentLoaded', () => {
-            const inputs = document.querySelectorAll('input[type="file"]');
-            inputs.forEach(input => {
-                input.addEventListener('change', async (e) => {
-                    const files = Array.from(input.files);
-                    if (files.length === 0) return;
-                    
-                    let hasHeic = false;
-                    const dataTransfer = new DataTransfer();
-                    
-                    for (let file of files) {
-                        if (file.name.toLowerCase().endsWith('.heic') || file.type === 'image/heic') {
-                            hasHeic = true;
-                            try {
-                                const convertedBlob = await heic2any({ blob: file, toType: "image/jpeg", quality: 0.9 });
-                                const blob = Array.isArray(convertedBlob) ? convertedBlob[0] : convertedBlob;
-                                const newFile = new File([blob], file.name.replace(/\.heic$/i, '.jpg'), { type: "image/jpeg" });
-                                dataTransfer.items.add(newFile);
-                            } catch (error) {
-                                console.error("HEIC Error", error);
-                            }
-                        } else {
-                            dataTransfer.items.add(file);
-                        }
-                    }
-                    
-                    if (hasHeic) {
-                        e.stopImmediatePropagation(); 
-                        input.files = dataTransfer.files;
-                        input.dispatchEvent(new Event('change', { bubbles: true }));
-                    }
-                }, true); 
-            });
-        });
-    </script>
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "WebPage",
-  "name": "PixSathi - Free Online Tools",
-  "url": "https://www.pixsathi.in/",
-  "publisher": {
-    "@type": "Organization",
-    "name": "PixSathi",
-    "logo": {
-      "@type": "ImageObject",
-      "url": "https://www.pixsathi.in/favicon.ico"
-    }
-  }
-}
-</script>
 </head>
-
 <body>
-        <header class="header">
+
+    <header class="header">
         <div class="container">
             <div class="logo">&#x1F4F8; PixSathi</div>
-            <p class="tagline">Free Online Tools for Everyone - 100% Free - Private</p>
             <nav class="nav" aria-label="Main navigation">
-                <a href="/">&#x1F3E0; Home</a>
-                <a href="/exams/" style="background:#f59e0b;color:white;padding:4px 10px;border-radius:6px;font-weight:600;">&#x1F1EE;&#x1F1F3; Indian Exams</a>
-                <a href="/international/" style="background:#10b981;color:white;padding:4px 10px;border-radius:6px;font-weight:600;">&#x1F6E0;&#xFE0F; International Tools</a>
-                <a href="/finance/" style="background:#10b981;color:white;padding:4px 10px;border-radius:6px;font-weight:600;">&#x1F4B0; Finance</a>
-                <a href="/blog/">&#x1F4DD; Blog</a>
-                <a href="/contact">&#x1F4EC; Contact</a>
+                <a href="/">Home</a>
+                <a href="/exams/" style="background:#f59e0b;color:white;">Indian Exams</a>
+                <a href="/international/" style="background:#10b981;color:white;">International Tools</a>
+                <a href="/finance/" style="background:#10b981;color:white;">Finance</a>
+                <a href="/blog/">Blog</a>
+                <a href="/contact">Contact</a>
             </nav>
         </div>
     </header>
-        <div style="max-width: 1100px; margin: 15px auto 0; padding: 0 20px; text-align: left;" class="no-print">
-        <a href="/" style="display: inline-flex; align-items: center; background: #eef2ff; color: #4f46e5; padding: 8px 16px; border-radius: 20px; text-decoration: none; font-weight: 600; font-size: 14px; border: 1px solid #c7d2fe; transition: 0.2s;">
-            &#8592; Back to Home
-        </a>
-    </div>
-<main class="container">
-        <section class="intro-section">
-            <h1>&#x1F4C4; PDF Merger</h1>
-            <p>Merge multiple PDF files into one &#x2014; free, private, no signup.</p>
-        </section>
-        <a href="/international/" style="background:#10b981;color:white;padding:4px 10px;border-radius:6px;font-weight:600;">&#x1F6E0;&#xFE0F; International Tools</a>
+
+    <main class="container">
+        <a href="/" style="display: inline-block; margin-bottom: 10px; padding: 8px 16px; background: #eef2ff; color: #4f46e5; border-radius: 20px; text-decoration: none; font-size: 13px; font-weight: 600;">&#8592; Back to Home</a>
+        
+        <h1 class="page-title">&#x1F4C4; PDF Merger</h1>
+        <p style="text-align: center; color: #475569; margin-bottom: 20px;">Merge multiple PDF files into one — free, private, no signup.</p>
+
         <div class="tool-box">
             <h3>Upload PDF Files</h3>
-            <input type="file" id="pdfInput" accept="application/pdf,.pdf" multiple>
-            <div class="file-list" id="fileList"></div>
-            <button id="mergeBtn" onclick="mergePDFs()" disabled>Merge PDF Files</button>
-            <div class="status-box" id="status" style="display:none;"></div>
-            <div class="preview-box" id="previewBox" style="display:none;">
-                <a id="downloadLink" class="download-btn" download="merged.pdf">&#x2B07; Download Merged PDF</a>
+            <div class="upload-area" onclick="document.getElementById('pdfInput').click()">
+                <p style="color: #64748b; font-weight: 500;">Click to choose PDF files</p>
+                <input type="file" id="pdfInput" accept="application/pdf,.pdf" multiple style="display: none;" onchange="handleFileSelect(event)">
             </div>
+            
+            <div class="file-list" id="fileList"></div>
+            <button class="btn" id="mergeBtn" onclick="mergePDFs()" disabled>Merge PDF Files</button>
+            
+            <div class="status-box" id="status"></div>
+            <a id="downloadLink" class="download-btn" download="merged.pdf">Download Merged PDF</a>
         </div>
-        <section class="content-section">
+
+        <div class="content-section">
             <h2>How to Use</h2>
-            <ol>
-                <li>Click "Upload PDF Files" and select 2 or more PDF files</li>
-                <li>Files will be listed below</li>
-                <li>Click "Merge PDF Files"</li>
-                <li>Download your merged PDF</li>
-            </ol>
+            <ul>
+                <li>Click "Choose PDF files" and select 2 or more PDF files.</li>
+                <li>Files will be listed below.</li>
+                <li>Click "Merge PDF Files".</li>
+                <li>Download your merged PDF.</li>
+            </ul>
             <h2>Why Use Our Tool?</h2>
             <ul>
-                <li>&#x2705; 100% Free &#x2014; no signup, no login</li>
-                <li>&#x2705; No Watermark</li>
-                <li>&#x2705; Files processed in your browser &#x2014; never uploaded</li>
-                <li>&#x2705; Works on mobile, tablet, and desktop</li>
-                <li>&#x2705; Instant results</li>
+                <li><strong>100% Free:</strong> No signup, no login.</li>
+                <li><strong>No Watermark:</strong> Clean output.</li>
+                <li><strong>Privacy First:</strong> Files processed in your browser.</li>
             </ul>
-            <h2>Frequently Asked Questions</h2>
-            <h3>Is this tool really free?</h3>
-            <p>Yes, 100% free. No signup, no hidden charges.</p>
-            <h3>Are my PDFs uploaded to a server?</h3>
-            <p>No. All merging happens in your browser. Your files never leave your device.</p>
-            <h3>Can I merge more than 2 PDFs?</h3>
-            <p>Yes, you can merge as many PDF files as you want.</p>
-            <h2>Related Tools</h2>
-            <ul>
-                <li><a href="/international/pdf-to-jpg">PDF to JPG</a></li>
-                <li><a href="/international/image-compressor">Image Compressor</a></li>
-                <li><a href="/international/signature-resizer">Signature Resizer</a></li>
-                <li><a href="/international/" style="background:#10b981;color:white;padding:4px 10px;border-radius:6px;font-weight:600;">&#x1F6E0;&#xFE0F; International Tools</a></li>
-            </ul>
-        </section>
-    </main>
-    <footer class="footer">
-        <div class="container">
-            <p>&copy; 2026 PixSathi | Made for Everyone &#x1F30D;</p>
-            <p style="margin-top: 6px; font-size: 12px;">
-                <a href="/">&#x1F3E0; Home</a> &#xB7; 
-                <a href="/about">About</a> &#xB7; 
-                <a href="/privacy-policy">Privacy</a> &#xB7; 
-                <a href="/disclaimer">Disclaimer</a> &#xB7; 
-                <a href="/contact">&#x1F4EC; Contact</a>
-            </p>
-            <div style="margin-top: 15px;">
-                <a href='https://www.saashub.com/pixsathi-in?utm_source=badge&utm_campaign=badge&utm_content=pixsathi-in&badge_variant=color&badge_kind=approved' target='_blank'>
-                    <img src="https://cdn-b.saashub.com/img/badges/approved-color.png?v=1" alt="PixSathi.in badge" style="max-width: 150px;"/>
-                </a>
-            </div>
         </div>
+    </main>
+
+    <footer class="footer">
+        <p>&copy; 2026 PixSathi | Made for Everyone</p>
+        <p style="margin-top: 8px;">
+            <a href="/">Home</a> | 
+            <a href="/about">About</a> | 
+            <a href="/privacy-policy">Privacy</a> | 
+            <a href="/disclaimer">Disclaimer</a> | 
+            <a href="/contact">Contact</a>
+        </p>
     </footer>
+
     <script src="https://cdnjs.cloudflare.com/ajax/libs/pdf-lib/1.17.1/pdf-lib.min.js"></script>
     <script>
-    var selectedFiles = [];
+        var selectedFiles = [];
 
-    document.getElementById('pdfInput').addEventListener('change', function(e) {
-        var files = Array.from(e.target.files);
-        files.forEach(function(file) {
-            selectedFiles.push(file);
-        });
-        renderFileList();
-    });
-
-    function renderFileList() {
-        var list = document.getElementById('fileList');
-        list.innerHTML = '';
-        if (selectedFiles.length === 0) {
-            document.getElementById('mergeBtn').disabled = true;
-            return;
+        function handleFileSelect(e) {
+            var files = Array.from(e.target.files);
+            files.forEach(function(file) {
+                selectedFiles.push(file);
+            });
+            renderFileList();
         }
-        selectedFiles.forEach(function(file, index) {
-            var item = document.createElement('div');
-            item.className = 'file-item';
-            item.innerHTML = '<span class="icon">\u{1F4C4}</span>' +
-                '<span class="name">' + file.name + '</span>' +
-                '<span class="size">' + (file.size / 1024).toFixed(1) + ' KB</span>' +
-                '<button class="remove" onclick="removeFile(' + index + ')">\u2715</button>';
-            list.appendChild(item);
-        });
-        document.getElementById('mergeBtn').disabled = selectedFiles.length < 2;
-    }
 
-    function removeFile(index) {
-        selectedFiles.splice(index, 1);
-        renderFileList();
-    }
-
-    async function mergePDFs() {
-        var status = document.getElementById('status');
-        status.style.display = 'block';
-        status.textContent = 'Merging PDFs... Please wait.';
-
-        try {
-            var mergedPdf = await PDFLib.PDFDocument.create();
-
-            for (var i = 0; i < selectedFiles.length; i++) {
-                var file = selectedFiles[i];
-                var arrayBuffer = await file.arrayBuffer();
-                var pdf = await PDFLib.PDFDocument.load(arrayBuffer);
-                var pages = await mergedPdf.copyPages(pdf, pdf.getPageIndices());
-                pages.forEach(function(page) {
-                    mergedPdf.addPage(page);
-                });
+        function renderFileList() {
+            var list = document.getElementById('fileList');
+            list.innerHTML = '';
+            if (selectedFiles.length === 0) {
+                document.getElementById('mergeBtn').disabled = true;
+                return;
             }
-
-            var mergedBytes = await mergedPdf.save();
-            var blob = new Blob([mergedBytes], { type: 'application/pdf' });
-            var url = URL.createObjectURL(blob);
-
-            status.style.display = 'none';
-            document.getElementById('downloadLink').href = url;
-            document.getElementById('previewBox').style.display = 'block';
-
-        } catch (error) {
-            status.textContent = 'Error: ' + error.message;
+            selectedFiles.forEach(function(file, index) {
+                var item = document.createElement('div');
+                item.className = 'file-item';
+                item.innerHTML = '<span class="name">' + file.name + '</span>' +
+                    '<span class="size">' + (file.size / 1024).toFixed(1) + ' KB</span>' +
+                    '<button class="remove" onclick="removeFile(' + index + ')">X</button>';
+                list.appendChild(item);
+            });
+            document.getElementById('mergeBtn').disabled = selectedFiles.length < 2;
         }
-    }
+
+        function removeFile(index) {
+            selectedFiles.splice(index, 1);
+            renderFileList();
+        }
+
+        async function mergePDFs() {
+            var status = document.getElementById('status');
+            status.style.display = 'block';
+            status.textContent = 'Merging PDFs... Please wait.';
+
+            try {
+                var mergedPdf = await PDFLib.PDFDocument.create();
+
+                for (var i = 0; i < selectedFiles.length; i++) {
+                    var file = selectedFiles[i];
+                    var arrayBuffer = await file.arrayBuffer();
+                    var pdf = await PDFLib.PDFDocument.load(arrayBuffer);
+                    var pages = await mergedPdf.copyPages(pdf, pdf.getPageIndices());
+                    pages.forEach(function(page) {
+                        mergedPdf.addPage(page);
+                    });
+                }
+
+                var mergedBytes = await mergedPdf.save();
+                var blob = new Blob([mergedBytes], { type: 'application/pdf' });
+                var url = URL.createObjectURL(blob);
+
+                status.style.display = 'none';
+                var downloadLink = document.getElementById('downloadLink');
+                downloadLink.href = url;
+                downloadLink.style.display = 'inline-block';
+
+            } catch (error) {
+                status.textContent = 'Error: ' + error.message;
+            }
+        }
     </script>
 
-<!-- UNIVERSAL LOADER START -->
-<div id="heic-loader-universal" style="display: none; position: fixed; top: 0; left: 0; width: 100%; height: 100%; background: rgba(255,255,255,0.9); z-index: 99999; flex-direction: column; justify-content: center; align-items: center;">
-    <div style="border: 5px solid #f3f3f3; border-top: 5px solid #4f46e5; border-radius: 50%; width: 50px; height: 50px; animation: heic-spin 1s linear infinite;"></div>
-    <p style="margin-top: 20px; font-weight: bold; color: #4f46e5; font-size: 20px; text-align: center;">Loading...</p>
-</div>
-<style>@keyframes heic-spin { 0% { transform: rotate(0deg); } 100% { transform: rotate(360deg); } }</style>
-<script src="https://cdn.jsdelivr.net/npm/heic2any@0.0.4/dist/heic2any.min.js"></script>
-<script id="heic-fix-universal-script">
-    document.addEventListener('DOMContentLoaded', () => {
-        const loader = document.getElementById('heic-loader-universal');
-        const inputs = document.querySelectorAll('input[type="file"]');
-        
-        inputs.forEach(input => {
-            input.addEventListener('change', async (e) => {
-                if (input.dataset.processing === 'true') {
-                    input.dataset.processing = 'false';
-                    return;
-                }
-                
-                const files = Array.from(input.files);
-                if (files.length === 0) return;
-
-                const hasHeic = files.some(file => file.name.toLowerCase().endsWith('.heic') || file.type === 'image/heic');
-
-                // Har baar photo upload par Loading dikhao
-                if(loader) loader.style.display = 'flex';
-
-                if (hasHeic) {
-                    e.stopImmediatePropagation(); 
-                    input.dataset.processing = 'true';
-                    
-                    const dataTransfer = new DataTransfer();
-                    for (let file of files) {
-                        if (file.name.toLowerCase().endsWith('.heic') || file.type === 'image/heic') {
-                            try {
-                                const convertedBlob = await heic2any({ blob: file, toType: "image/jpeg", quality: 0.9 });
-                                const blob = Array.isArray(convertedBlob) ? convertedBlob[0] : convertedBlob;
-                                const newFile = new File([blob], file.name.replace(/\.heic$/i, '.jpg'), { type: "image/jpeg" });
-                                dataTransfer.items.add(newFile);
-                            } catch (error) { 
-                                console.error("HEIC Error", error); 
-                                dataTransfer.items.add(file); 
-                            }
-                        } else {
-                            dataTransfer.items.add(file);
-                        }
-                    }
-                    input.files = dataTransfer.files;
-                    if(loader) loader.style.display = 'none';
-                    input.dispatchEvent(new Event('change', { bubbles: true }));
-                } else {
-                    // Normal JPG/PNG ke liye 800ms loading dikhao
-                    setTimeout(() => {
-                        if(loader) loader.style.display = 'none';
-                    }, 800);
-                }
-            }, true); 
-        });
-    });
-</script>
-<!-- UNIVERSAL LOADER END -->
 </body>
 </html>
