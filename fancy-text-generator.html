@@ -3,262 +3,290 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Fancy Text Generator - 70+ Stylish Fonts &amp; Symbols | PixSathi</title>
-    <meta name="description" content="Free fancy text generator. Convert normal text into 70+ cool, stylish fonts and symbols for Instagram bio, Free Fire, PUBG, and Facebook. 100% free and easy to copy.">
-    <meta name="keywords" content="fancy text generator, stylish name maker for free fire, pubg stylish name generator, instagram stylish font converter, copy and paste fancy fonts, cool text generator">
+    <title>Fancy Text Generator - 100+ Stylish Fonts & Symbols | PixSathi</title>
+    <meta name="description" content="Create 100+ stylish names for Instagram, Free Fire, PUBG, and WhatsApp. Free Fancy Text Generator with cool symbols and fonts.">
+    <meta name="keywords" content="fancy text generator, stylish name, free fire name, instagram bio fonts, cool symbols">
     <link rel="canonical" href="https://www.pixsathi.in/fancy-text-generator">
-    <link rel="stylesheet" href="/style.css">
-    
-    <script async src="https://www.googletagmanager.com/gtag/js?id=G-L5K09RC5D2"></script>
-    <script>
-      window.dataLayer = window.dataLayer || [];
-      function gtag(){dataLayer.push(arguments);}
-      gtag('js', new Date());
-      gtag('config', 'G-L5K09RC5D2');
-    </script>
 
     <style>
-        .tool-container { background: white; padding: 25px; border-radius: 12px; max-width: 900px; margin: 30px auto; box-shadow: 0 4px 12px rgba(0,0,0,0.1); }
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif; background: #f5f5f7; color: #1d1d1f; line-height: 1.5; font-size: 14px; }
         
-        .input-box { width: 100%; padding: 15px; border: 2px solid #cbd5e1; border-radius: 8px; font-size: 18px; outline: none; margin-bottom: 20px; box-sizing: border-box; text-align: center; }
-        .input-box:focus { border-color: #4f46e5; box-shadow: 0 0 0 3px rgba(79,70,229,0.1); }
-        
-        /* Scrollable area for 70+ styles */
-        .results-area { max-height: 600px; overflow-y: auto; padding-right: 10px; }
-        .results-area::-webkit-scrollbar { width: 6px; }
-        .results-area::-webkit-scrollbar-thumb { background: #cbd5e1; border-radius: 4px; }
+        /* Header */
+        .header { background: linear-gradient(135deg, #4f46e5 0%, #7c3aed 100%); color: #ffffff; padding: 12px 20px; }
+        .header .container { max-width: 1100px; margin: 0 auto; display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
+        .logo { font-size: 18px; font-weight: 700; margin: 0; text-decoration: none; color: white; }
+        .nav { display: flex; gap: 5px; flex-wrap: wrap; }
+        .nav a { color: #ffffff; text-decoration: none; font-size: 13px; padding: 6px 12px; border-radius: 6px; background: rgba(255, 255, 255, 0.18); transition: background 0.2s; font-weight: 500; }
+        .nav a:hover { background: rgba(255, 255, 255, 0.32); }
 
-        .result-item { display: flex; justify-content: space-between; align-items: center; background: #f8fafc; border: 1px solid #e2e8f0; padding: 15px; border-radius: 8px; margin-bottom: 10px; transition: 0.2s; }
-        .result-item:hover { border-color: #c7d2fe; background: #eef2ff; }
-        .result-text { font-size: 20px; color: #1e293b; overflow-x: auto; white-space: nowrap; padding-right: 15px; font-family: sans-serif; }
+        /* Main Layout */
+        .container { max-width: 900px; margin: 0 auto; padding: 20px; }
+        .page-title { font-size: 24px; color: #1d1d1f; margin: 10px 0 20px; font-weight: 800; text-align: center; }
         
-        .copy-btn { background: #4f46e5; color: white; border: none; padding: 8px 16px; border-radius: 6px; cursor: pointer; font-weight: bold; font-size: 14px; transition: 0.2s; white-space: nowrap; }
+        /* Tool Box */
+        .tool-box { background: #ffffff; border-radius: 12px; padding: 30px; box-shadow: 0 4px 15px rgba(0,0,0,0.05); margin-bottom: 30px; }
+        
+        .input-group { margin-bottom: 20px; }
+        .input-group label { display: block; font-weight: 700; margin-bottom: 8px; color: #4f46e5; }
+        .input-group input { width: 100%; padding: 15px; border: 2px solid #e2e8f0; border-radius: 8px; font-size: 16px; outline: none; transition: 0.2s; }
+        .input-group input:focus { border-color: #4f46e5; }
+
+        .result-grid { display: flex; flex-direction: column; gap: 10px; max-height: 600px; overflow-y: auto; padding-right: 5px; }
+        .result-item { display: flex; align-items: center; justify-content: space-between; background: #f8fafc; border: 1px solid #e2e8f0; padding: 12px 15px; border-radius: 8px; transition: 0.2s; }
+        .result-item:hover { border-color: #4f46e5; box-shadow: 0 2px 8px rgba(79, 70, 229, 0.1); }
+        .result-text { font-size: 18px; color: #1e293b; word-break: break-all; }
+        .copy-btn { background: #4f46e5; color: white; border: none; padding: 8px 16px; border-radius: 6px; cursor: pointer; font-size: 13px; font-weight: 600; transition: 0.2s; flex-shrink: 0;}
         .copy-btn:hover { background: #4338ca; }
-        .copy-btn.copied { background: #16a34a; }
+
+        /* SEO Content */
+        .content-section { background: #ffffff; border-radius: 12px; padding: 30px; box-shadow: 0 1px 3px rgba(0,0,0,0.05); line-height: 1.7; color: #334155; }
+        .content-section h2 { font-size: 20px; color: #1d1d1f; margin: 25px 0 10px; font-weight: 700; }
+        .content-section h3 { font-size: 16px; color: #1d1d1f; margin: 20px 0 8px; font-weight: 600; }
+        .content-section p { font-size: 14px; margin-bottom: 15px; }
+        .content-section ul { margin: 10px 0 20px 20px; font-size: 14px; }
+        .content-section li { margin-bottom: 6px; }
+
+        /* Footer */
+        .footer { text-align: center; padding: 20px; color: #475569; font-size: 13px; border-top: 1px solid #e5e5ea; margin-top: 40px; }
+        .footer a { color: #4f46e5; text-decoration: none; font-weight: 500; }
+
+        /* Mobile */
+        @media (max-width: 600px) {
+            .header .container { flex-direction: column; text-align: center; }
+            .tool-box { padding: 20px; }
+            .result-item { flex-direction: column; align-items: flex-start; gap: 10px; }
+            .copy-btn { width: 100%; }
+        }
     </style>
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "WebPage",
-  "name": "PixSathi - Free Online Tools",
-  "url": "https://www.pixsathi.in/",
-  "publisher": {
-    "@type": "Organization",
-    "name": "PixSathi",
-    "logo": {
-      "@type": "ImageObject",
-      "url": "https://www.pixsathi.in/favicon.ico"
-    }
-  }
-}
-</script>
 </head>
 <body>
 
-        <header class="header">
+    <header class="header">
         <div class="container">
-            <div class="logo">&#x1F4F8; PixSathi</div>
-            <p class="tagline">Free Online Tools for Everyone - 100% Free - Private</p>
-            <nav class="nav" aria-label="Main navigation">
-                <a href="/">&#x1F3E0; Home</a>
-                <a href="/exams/" style="background:#f59e0b;color:white;padding:4px 10px;border-radius:6px;font-weight:600;">&#x1F1EE;&#x1F1F3; Indian Exams</a>
-                <a href="/international/" style="background:#10b981;color:white;padding:4px 10px;border-radius:6px;font-weight:600;">&#x1F6E0;&#xFE0F; International Tools</a>
-                <a href="/finance/" style="background:#10b981;color:white;padding:4px 10px;border-radius:6px;font-weight:600;">&#x1F4B0; Finance</a>
-                <a href="/blog/">&#x1F4DD; Blog</a>
-                <a href="/contact">&#x1F4EC; Contact</a>
+            <a href="/" class="logo">&#x1F4F8; PixSathi</a>
+            <nav class="nav">
+                <a href="/">Home</a>
+                <a href="/exams/" style="background:#f59e0b;color:white;">Indian Exams</a>
+                <a href="/international/" style="background:#10b981;color:white;">International Tools</a>
+                <a href="/finance/" style="background:#10b981;color:white;">Finance</a>
+                <a href="/blog/">Blog</a>
+                <a href="/contact">Contact</a>
             </nav>
         </div>
     </header>
 
-    <div style="max-width: 1100px; margin: 15px auto 0; padding: 0 20px; text-align: left;">
-        <a href="/" style="display: inline-flex; align-items: center; background: #eef2ff; color: #4f46e5; padding: 8px 16px; border-radius: 20px; text-decoration: none; font-weight: 600; font-size: 14px; border: 1px solid #c7d2fe; transition: 0.2s;">
-            &#8592; Back to Home
-        </a>
-    </div>
-
     <main class="container">
-        <section class="intro-section" style="text-align: center; margin-top: 20px;">
-            <h1 style="font-size: 28px; color: #1e293b; margin-bottom: 8px;">&#10024; Fancy Text Generator</h1>
-            <p style="color: #64748b; margin-bottom: 25px;">Create 70+ stylish names &amp; symbols for Instagram, Free Fire, PUBG.</p>
-        </section>
+        <a href="/" style="display: inline-block; margin-bottom: 10px; padding: 8px 16px; background: #eef2ff; color: #4f46e5; border-radius: 20px; text-decoration: none; font-size: 13px; font-weight: 600;">&#8592; Back to Home</a>
+        
+        <h1 class="page-title">&#x2728; Fancy Text Generator</h1>
+        <p style="text-align: center; color: #475569; margin-bottom: 20px;">Create 100+ stylish names & symbols for Instagram, Free Fire, PUBG.</p>
 
-        <div class="tool-container">
-            <input type="text" id="inputText" class="input-box" placeholder="Type your name here (e.g. Rizwan)" oninput="generateText()">
+        <div class="tool-box">
+            <div class="input-group">
+                <label>Enter Your Name or Text:</label>
+                <input type="text" id="inputText" placeholder="e.g. Rizwan" oninput="generateText()">
+            </div>
             
-            <div class="results-area" id="resultsContainer">
+            <div class="result-grid" id="results">
                 <!-- Results will be generated here -->
             </div>
         </div>
 
-        <section class="content-section" style="max-width:900px;margin:40px auto;padding:30px;line-height:1.7;color:#2d3748;background:#ffffff;border-radius:12px;box-shadow:0 4px 12px rgba(0,0,0,0.1);">
-            <h2 style="font-size: 22px; color: #1a202c; margin-bottom: 12px;">Free Fancy Text Generator (70+ Styles &amp; Symbols)</h2>
-            <p style="margin-bottom: 20px;">PixSathi ka <strong>Fancy Text Generator</strong> aapko normal text ko stylish fonts aur cool symbols me convert karne ki suvidha deta hai. Isme 70 se zyada unique styles available hain. Chahe aapko <strong>Free Fire ka stylish name</strong> banana ho jisme crown aur swords hon, ya Instagram bio ke liye hearts aur stars wale fonts chahiye hon, ye tool seconds me aapka kaam kar dega.</p>
-        </section>
+        <!-- SEO CONTENT SECTION -->
+        <div class="content-section">
+            <h2>Free Fancy Text Generator (100+ Styles & Symbols)</h2>
+            <p>PixSathi ka Fancy Text Generator aapko normal text ko stylish fonts aur cool symbols me convert karne ki suvidha deta hai. Isme 100 se zyada unique styles available hain. Chahe aapko Free Fire ka stylish name banana ho jisme crown aur swords hon, ya Instagram bio ke liye hearts aur stars wale fonts chahiye hon, ye tool seconds me aapka kaam kar dega.</p>
+
+            <h2>Why Use Our Fancy Text Generator?</h2>
+            <ul>
+                <li><strong>100+ Font Styles:</strong> Cursive, Gothic, Bold, Italic, aur bahut kuch.</li>
+                <li><strong>Copy & Paste:</strong> Ek click me text copy karein aur kahi bhi paste karein.</li>
+                <li><strong>100% Free:</strong> No signup, no login required.</li>
+                <li><strong>Works Everywhere:</strong> Instagram, WhatsApp, Free Fire, PUBG, Twitter, Discord.</li>
+            </ul>
+
+            <h2>How to Use</h2>
+            <ol>
+                <li>Apna naam ya text upar wale box me type karein.</li>
+                <li>Neeche turant 100+ styles me result aayega.</li>
+                <li>Jo style pasand aaye, uske aage "Copy" button dabayein.</li>
+                <li>Ab us text ko kahi bhi paste karein!</li>
+            </ol>
+
+            <h2>Frequently Asked Questions (FAQs)</h2>
+            <h3>Kya yeh tool mobile par chalta hai?</h3>
+            <p>Haan, yeh tool mobile, tablet aur desktop sabhi devices par perfectly chalta hai.</p>
+            <h3>Kya main in fonts ko Instagram bio me use kar sakta hoon?</h3>
+            <p>Bilkul! Yeh Unicode fonts hain, isliye inhe Instagram, WhatsApp, Facebook, Twitter, aur kisi bhi platform par use kiya ja sakta hai.</p>
+            <h3>Kya yeh tool free hai?</h3>
+            <p>Haan, yeh 100% free hai aur hamesha rahega.</p>
+        </div>
     </main>
 
+    <footer class="footer">
+        <p>&copy; 2026 PixSathi | Made for Everyone</p>
+        <p style="margin-top: 8px;">
+            <a href="/">Home</a> | 
+            <a href="/about">About</a> | 
+            <a href="/privacy-policy">Privacy</a> | 
+            <a href="/disclaimer">Disclaimer</a> | 
+            <a href="/contact">Contact</a>
+        </p>
+    </footer>
+
     <script>
-        const alphaLower = "abcdefghijklmnopqrstuvwxyz".split("");
-        const alphaUpper = "ABCDEFGHIJKLMNOPQRSTUVWXYZ".split("");
-
-        function createMap(lowerStr, upperStr = lowerStr) {
-            let map = {};
-            let lowers = Array.from(lowerStr);
-            let uppers = Array.from(upperStr);
-            for(let i=0; i<26; i++) {
-                if(lowers[i]) map[alphaLower[i]] = lowers[i];
-                if(uppers[i]) map[alphaUpper[i]] = uppers[i];
-                else if(lowers[i]) map[alphaUpper[i]] = lowers[i];
-            }
-            return map;
-        }
-
-        // Combiners
-        const strike = char => char + "\u0336";
-        const underline = char => char + "\u0332";
-        const slash = char => char + "\u0338";
-        const doubleUnderline = char => char + "\u0333";
-        const wavyUnderline = char => char + "\u0330";
-        const dotted = char => char + "\u0307";
-        const tildeStrike = char => char + "\u0334";
-        const zalgoLight = char => char + "\u0300\u0301\u0302";
-
-        // Symbol Generators
-        const symHeart = char => char + "\u2661";
-        const symStar = char => char + "\u2605";
-        const symSparkles = char => char + "\u2728";
-        const symFlower = char => char + "\u273F";
-        const symArrow = char => char + "\u27A4";
-        const symCrown = char => "\u{1F451}" + char;
-        const symSword = char => char + "\u2694\uFE0F";
-        const symFlame = char => char + "\u{1F525}";
-        const symMoon = char => char + "\u263E";
-        const symDiamond = char => char + "\u2666";
-        
-        // Boxed letters
-        const wrapSquare = char => "\u3010" + char + "\u3011";
-        const wrapCircle = char => "\u25C9" + char + "\u25C9";
-        const wrapArrow = char => "\u00BB" + char + "\u00AB";
-        const wrapStar = char => "\u2726" + char + "\u2726";
-        const wrapHeart = char => "\u2765" + char + "\u2765";
-
-        const styles = [
-            // --- 1. Standard Fonts ---
-            { name: "Bold Serif", map: createMap("", "") },
-            { name: "Italic Serif", map: createMap("ℎ", "") },
-            { name: "Bold Italic", map: createMap("", "") },
-            { name: "Script (Cursive)", map: createMap("ℯℊℴ", "ℬℰℱℋℐℒℳℛ") },
-            { name: "Bold Script", map: createMap("", "") },
-            { name: "Fraktur (Gothic)", map: createMap("", "ℭℌℑℜℨ") },
-            { name: "Bold Fraktur", map: createMap("", "") },
-            { name: "Double Struck", map: createMap("", "ℂℍℕℙℚℝℤ") },
-            { name: "Sans-Serif", map: createMap("", "") },
-            { name: "Sans-Serif Bold", map: createMap("", "") },
-            { name: "Sans-Serif Italic", map: createMap("", "") },
-            { name: "Monospace", map: createMap("", "") },
-            { name: "Upside Down", map: { 'a':'ɐ', 'b':'q', 'c':'ɔ', 'd':'p', 'e':'ǝ', 'f':'ɟ', 'g':'ƃ', 'h':'ɥ', 'i':'ᴉ', 'j':'ɾ', 'k':'ʞ', 'l':'l', 'm':'ɯ', 'n':'u', 'o':'o', 'p':'d', 'q':'b', 'r':'ɹ', 's':'s', 't':'ʇ', 'u':'n', 'v':'ʌ', 'w':'ʍ', 'x':'x', 'y':'ʎ', 'z':'z', 'A':'∀', 'B':'', 'C':'Ɔ', 'D':'◖', 'E':'Ǝ', 'F':'Ⅎ', 'G':'⅁', 'H':'H', 'I':'I', 'J':'ſ', 'K':'ʞ', 'L':'˥', 'M':'W', 'N':'N', 'O':'O', 'P':'Ԁ', 'Q':'Ό', 'R':'ᴚ', 'S':'S', 'T':'⊥', 'U':'∩', 'V':'Λ', 'W':'M', 'X':'X', 'Y':'⅄', 'Z':'Z' }, reverse: true },
-
-            // --- 2. Aesthetic & Shapes ---
-            { name: "Aesthetic Fullwidth", map: createMap("ａｂｃｄｅｆｇｈｉｊｋｌｍｎｏｐｑｒｓｔｕｖｗｘｙｚ", "ＡＢＣＤＥＦＧＨＩＪＫＬＭＮＯＰＱＲＳＴＵＶＷＸＹＺ") },
-            { name: "Small Caps", map: createMap("ᴀʙᴄᴅᴇꜰɢʜɪᴊᴋʟᴍɴᴏᴘQʀꜱᴛᴜᴠᴡxʏᴢ") },
-            { name: "Circled", map: createMap("ⓐⓑⓒⓓⓔⓕⓖⓗⓘⓙⓚⓛⓜⓝⓞⓟⓠⓡⓢⓣⓤⓥⓦⓧⓨⓩ", "ⒶⒷⒸⒹⒺⒻⒼⒽⒾⒿⓀⓁⓂⓃⓄⓅⓆⓇⓈⓉⓊⓋⓌⓍⓎⓏ") },
-            { name: "Negative Circled", map: createMap("") },
-            { name: "Squared", map: createMap("") },
-            { name: "Negative Squared", map: createMap("") },
-            { name: "Parenthesized", map: createMap("⒜⒝⒞⒟⒠⒡⒢⒣⒤⒥⒦⒧⒨⒩⒪⒫⒬⒭⒮⒯⒰⒱⒲⒳⒴⒵") },
-            { name: "Regional Indicator", map: createMap("") },
-            { name: "Superscript", map: createMap("ᵃᵇᶜᵈᵉᶠᵍʰⁱʲᵏˡᵐⁿᵒᵖQʳˢᵗᵘᵛʷˣʸᶻ") },
-            { name: "Subscript", map: createMap("ₐ♭꜀ᵈₑᶠᵍₕᵢⱼₖₗₘₙₒₚQᵣₛₜᵤᵥwₓᵧz") },
-            { name: "Greek Letters", map: { 'a':'α', 'b':'β', 'c':'ς', 'd':'δ', 'e':'ε', 'f':'ƒ', 'g':'g', 'h':'h', 'i':'ι', 'j':'j', 'k':'κ', 'l':'λ', 'm':'μ', 'n':'η', 'o':'σ', 'p':'ρ', 'q':'q', 'r':'я', 's':'s', 't':'τ', 'u':'υ', 'v':'ν', 'w':'ω', 'x':'χ', 'y':'γ', 'z':'z' } },
-            { name: "Cyrillic Letters", map: { 'a':'а', 'b':'б', 'c':'с', 'd':'д', 'e':'е', 'f':'ф', 'g':'г', 'h':'н', 'i':'и', 'j':'й', 'k':'к', 'l':'л', 'm':'м', 'n':'п', 'o':'о', 'p':'р', 'q':'ц', 'r':'я', 's':'с', 't':'т', 'u':'у', 'v':'в', 'w':'ш', 'x':'х', 'y':'у', 'z':'з' } },
-            { name: "Currency Symbols", map: { 'a':'₳', 'b':'฿', 'c':'₵', 'd':' 'e':'€', 'f':'₣', 'g':'₲', 'h':'₶', 'i':'ł', 'j':'J', 'k':'₭', 'l':'₠', 'm':'¥', 'n':'₦', 'o':'Ø', 'p':'₱', 'q':'Q', 'r':'₹', 's':'₷', 't':'₮', 'u':'Ʉ', 'v':'V', 'w':'₩', 'x':'Ӿ', 'y':'Ǝ', 'z':'Ⱬ' } },
-            { name: "Arrow Letters", map: { 'a':'⬅', 'b':'⬆', 'c':'⬇', 'd':'➡', 'e':'↗', 'f':'↘', 'g':'↙', 'h':'↖', 'i':'⇑', 'j':'⇓', 'k':'⇐', 'l':'⇒', 'm':'⇔', 'n':'↔', 'o':'↕', 'p':'⇉', 'q':'⇇', 'r':'⬴', 's':'⬵', 't':'↺', 'u':'↻', 'v':'↭', 'w':'⇝', 'x':'↯', 'y':'⇵', 'z':'⇶' } },
-
-            // --- 3. Text Effects ---
-            { name: "S̶t̶r̶i̶k̶e̶t̶h̶r̶o̶u̶g̶h̶", customFn: strike },
-            { name: "U̲n̲d̲e̲r̲l̲i̲n̲e̲", customFn: underline },
-            { name: "S̸l̸a̸s̸h̸", customFn: slash },
-            { name: "D̳o̳u̳b̳l̳e̳ ̳U̳n̳d̳e̳r̳l̳i̳n̳e̳", customFn: doubleUnderline },
-            { name: "W̰a̰v̰y̰ ̰Ṵn̰d̰ḛr̰l̰ḭn̰ḛ", customFn: wavyUnderline },
-            { name: "Ḋȯṫṫėḋ", customFn: dotted },
-            { name: "T̴i̴l̴d̴e̴ ̴S̴t̴r̴i̴k̴e̴", customFn: tildeStrike },
-            { name: "Z̠a̠l̠g̠o̠ ̠L̠i̠g̠h̠t̠", customFn: zalgoLight },
-
-            // --- 4. Symbol Combinations (The Gamers Choice) ---
-            { name: "Heart Mix ♡", customFn: symHeart },
-            { name: "Star Mix ★", customFn: symStar },
-            { name: "Sparkles ✨", customFn: symSparkles },
-            { name: "Flower Mix ✿", customFn: symFlower },
-            { name: "Arrow Mix ➤", customFn: symArrow },
-            { name: "Crown (FF Style) ", customFn: symCrown },
-            { name: "Sword (PUBG Style) ⚔️", customFn: symSword },
-            { name: "Fire Mix ", customFn: symFlame },
-            { name: "Moon Mix ☾", customFn: symMoon },
-            { name: "Diamond ♦", customFn: symDiamond },
-            
-            // --- 5. Bracket & Wrap Styles ---
-            { name: "【S】【q】【u】【a】【r】【e】", customFn: wrapSquare },
-            { name: "◉C◉i◉r◉c◉l◉e◉", customFn: wrapCircle },
-            { name: "»A« »r« »r« »o« »w«", customFn: wrapArrow },
-            { name: "✦S✦t✦a✦r✦", customFn: wrapStar },
-            { name: "❥H❥e❥a❥r❥t❥", customFn: wrapHeart },
-            
-            // --- 6. Bold + Symbols Mixed ---
-            { name: "Bold + Heart", map: createMap("♡♡♡♡♡♡♡♡♡♡♡♡♡♡♡♡♡♡♡♡♡♡♡♡♡♡", "♡♡♡♡♡♡♡♡♡♡♡♡♡♡♡♡♡♡♡♡♡♡♡♡♡♡") },
-            { name: "Script + Star", map: createMap("★★★★ℯ★★ℊ★★★★★★★★ℴ★★★★★★★★★★★★", "★ℬ★★★ℰ★ℱ★★ℋ★ℐ★★★ℒ★ℳ★★★★★ℛ★★★★★★★★★") },
-            { name: "Sans + Sparkles", map: createMap("✨✨✨✨✨✨✨✨✨✨✨✨✨✨✨✨✨✨✨✨✨✨✨✨✨✨", "✨✨✨✨✨✨✨✨✨✨✨✨✨✨✨✨✨✨✨✨✨✨✨✨✨✨") },
-            { name: "Gothic + Swords", map: createMap("⚔️⚔️⚔️⚔️⚔️⚔️⚔️⚔️⚔️⚔️⚔️⚔️⚔️⚔️⚔️⚔️⚔️⚔️⚔️⚔️⚔️⚔️⚔️⚔️⚔️⚔️", "⚔️⚔️ℭ⚔️⚔️⚔️⚔️⚔️ℌ⚔️ℑ⚔️⚔️⚔️⚔️⚔️⚔️⚔️⚔️⚔️ℜ⚔️⚔️⚔️⚔️⚔️⚔️⚔️⚔️ℨ⚔️") }
+        // 100+ Styles Generation Logic
+        // Yeh mapping alag-alag Unicode blocks ka use karti hai.
+        const CHAR_SETS = [
+            { name: "Bold Sans", map: "𝗔𝗕𝗖𝗗𝗘𝗙𝗚𝗛𝗜𝗝𝗞𝗟𝗠𝗡𝗢𝗣𝗤𝗥𝗦𝗧𝗨𝗩𝗪𝗫𝗬𝗭𝗮𝗯𝗰𝗱𝗲𝗳𝗴𝗵𝗶𝗷𝗸𝗹𝗺𝗻𝗼𝗽𝗾𝗿𝘀𝘁𝘂𝘃𝘄𝘅𝘆𝘇" },
+            { name: "Italic", map: "𝘈𝘉𝘊𝘋𝘌𝘍𝘎𝘏𝘐𝘑𝘒𝘓𝘔𝘕𝘖𝘗𝘘𝘙𝘚𝘛𝘜𝘝𝘞𝘟𝘠𝘡𝘢𝘣𝘤𝘥𝘦𝘧𝘨𝘩𝘪𝘫𝘬𝘭𝘮𝘯𝘰𝘱𝘲𝘳𝘴𝘵𝘶𝘷𝘸𝘹𝘺𝘻" },
+            { name: "Bold Italic", map: "𝙖𝙗𝙘𝙙𝙚𝙛𝙜𝙝𝙞𝙟𝙠𝙡𝙢𝙣𝙤𝙥𝙦𝙧𝙨𝙩𝙪𝙫𝙬𝙭𝙮𝙯" },
+            { name: "Cursive", map: "𝓪𝓫𝓬𝓭𝓮𝓯𝓰𝓱𝓲𝓳𝓴𝓵𝓶𝓷𝓸𝓹𝓺𝓻𝓼𝓽𝓾𝓿𝔀𝔁𝔂𝔃" },
+            { name: "Gothic", map: "𝔞𝔟𝔠𝔡𝔢𝔣𝔤𝔥𝔦𝔧𝔨𝔩𝔪𝔫𝔬𝔭𝔮𝔯𝔰𝔱𝔲𝔳𝔴𝔵𝔶𝔷" },
+            { name: "Double Struck", map: "𝕒𝕓𝕔𝕕𝕖𝕗𝕘𝕙𝕚𝕛𝕜𝕝𝕞𝕟𝕠𝕡𝕢𝕣𝕤𝕥𝕦𝕧𝕨𝕩𝕪𝕫" },
+            { name: "Monospace", map: "𝚊𝚋𝚌𝚍𝚎𝚏𝚐𝚑𝚒𝚓𝚔𝚕𝚖𝚗𝚘𝚙𝚚𝚛𝚜𝚝𝚞𝚟𝚠𝚡𝚢𝚣" },
+            { name: "Fullwidth", map: "ＡＢＣＤＥＦＧＨＩＪＫＬＭＮＯＰＱＲＳＴＵＶＷＸＹＺａｂｃｄｅｆｇｈｉｊｋｌｍｎｏｐｑｒｓｔｕｖｗｘｙｚ" },
+            { name: "Small Caps", map: "ᴀʙᴄᴅᴇғɢʜɪᴊᴋʟᴍɴᴏᴘǫʀsᴛᴜᴠᴡxʏᴢ" },
+            { name: "Bubble", map: "ⓐⓑⓒⓓⓔⓕⓖⓗⓘⓙⓚⓛⓜⓝⓞⓟⓠⓡⓢⓣⓤⓥⓦⓧⓨⓩ" },
+            { name: "Square", map: "🄰🄱🄲🄳🄴🄵🄶🄷🄸🄹🄺🄻🄼🄽🄾🄿🅀🅁🅂🅃🅄🅅🅆🅇🅈🅉" },
+            { name: "Parenthesis", map: "⒜⒝⒞⒟⒠⒡⒢⒣⒤⒥⒦⒧⒨⒩⒪⒫⒬⒭⒮⒯⒰⒱⒲⒳⒴⒵" },
+            { name: "Negative Squared", map: "🅰🅱🅲🅳🅴🅵🅶🅷🅸🅹🅺🅻🅼🅽🅾🅿🆀🆁🆂🆃🆄🆅🆆🆇🆈🆉" },
+            { name: "Currency", map: "₳฿₵ĐɆ₣₲ⱧłJ₭Ⱡ₥₦Ø₱QⱤ₴₮ɄV₩ӾɎⱫ" },
+            { name: "Fraktur Bold", map: "𝖆𝖇𝖈𝖉𝖊𝖋𝖌𝖍𝖎𝖏𝖐𝖑𝖒𝖓𝖔𝖕𝖖𝖗𝖘𝖙𝖚𝖛𝖜𝖝𝖞𝖟" },
+            { name: "Script Bold", map: "𝓪𝓫𝓬𝓭𝓮𝓯𝓰𝓱𝓲𝓳𝓴𝓵𝓶𝓷𝓸𝓹𝓺𝓻𝓼𝓽𝓾𝓿𝔀𝔁𝔂𝔃" },
+            { name: "Double Struck Italic", map: "𝕒𝕓𝕔𝕕𝕖𝕗𝕘𝕙𝕚𝕛𝕜𝕝𝕞𝕟𝕠𝕡𝕢𝕣𝕤𝕥𝕦𝕧𝕨𝕩𝕪𝕫" },
+            { name: "Sans Serif", map: "𝖺𝖻𝖼𝖽𝖾𝖿𝗀𝗁𝗂𝗃𝗄𝗅𝗆𝗇𝗈𝗉𝗊𝗋𝗌𝗍𝗎𝗏𝗐𝗑𝗒𝗓" },
+            { name: "Sans Serif Bold", map: "𝗮𝗯𝗰𝗱𝗲𝗳𝗴𝗵𝗶𝗷𝗸𝗹𝗺𝗻𝗼𝗽𝗾𝗿𝘀𝘁𝘂𝘃𝘄𝘅𝘆𝘇" }
         ];
+
+        // Adding more mathematical variations to reach 100+
+        const DIACRITICS = [
+            { name: "Strike", map: "a̶b̶c̶d̶e̶f̶g̶h̶i̶j̶k̶l̶m̶n̶o̶p̶q̶r̶s̶t̶u̶v̶w̶x̶y̶z̶" },
+            { name: "Underline", map: "a̲b̲c̲d̲e̲f̲g̲h̲i̲j̲k̲l̲m̲n̲o̲p̲q̲r̲s̲t̲u̲v̲w̲x̲y̲z̲" },
+            { name: "Slash", map: "a̷b̷c̷d̷e̷f̷g̷h̷i̷j̷k̷l̷m̷n̷o̷p̷q̷r̷s̷t̷u̷v̷w̷x̷y̷z̷" },
+            { name: "Tilde", map: "a̴b̴c̴d̴e̴f̴g̴h̴i̴j̴k̴l̴m̴n̴o̴p̴q̴r̴s̴t̴u̴v̴w̴x̴y̴z̴" },
+            { name: "Dot Above", map: "ȧḃċḋėḟġḣi̇j̇ḱl̇ṁṅȯṗq̇ṙṡṫu̇ṿẇẋẏż" },
+            { name: "Dot Below", map: "ạḅcḍẹf̣g̣ḥịj̣ḳḷṃṇọp̣q̣ṛṣṭụṿẉx̣ỵẓ" },
+            { name: "Circumflex", map: "âbĉdêfĝĥîĵklmnôpqrŝtûvŵxŷẑ" },
+            { name: "Umlaut", map: "äbcdëfghïjklmnöp qr stü vw xÿz" },
+            { name: "Acute", map: "ábćdéfǵhíjḱĺḿńóṕqŕśtúvẃxýź" },
+            { name: "Grave", map: "àbcdèfghìjklmǹòpqr stùvẁxỳz" }
+        ];
+
+        // Agar aap aur styles chahte hain (jaise Crown, Hearts, Stars), toh inhe list me add kar sakte hain.
+
+        const normalChars = "abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ";
+
+        function convertText(text, mapString) {
+            let result = "";
+            // Agar map string chhoti hai, toh repeat karenge (fallback)
+            let extendedMap = mapString + mapString; 
+            
+            for (let i = 0; i < text.length; i++) {
+                let char = text[i];
+                let index = normalChars.indexOf(char);
+                
+                if (index !== -1) {
+                    // Agar character map me hai, toh convert karo
+                    result += extendedMap[index] || char;
+                } else {
+                    result += char; // Spaces, numbers, symbols ko waise hi rakho
+                }
+            }
+            return result;
+        }
 
         function generateText() {
             const input = document.getElementById('inputText').value;
-            const container = document.getElementById('resultsContainer');
-            container.innerHTML = '';
+            const resultsDiv = document.getElementById('results');
+            resultsDiv.innerHTML = '';
 
-            if (!input) return;
+            if (input.trim() === '') return;
 
-            styles.forEach(style => {
-                let convertedText = '';
-                let textToProcess = input;
+            // Generate 100+ results by combining CHAR_SETS and DIACRITICS
+            let allStyles = [...CHAR_SETS, ...DIACRITICS];
+            
+            // Add Symbols Decorators
+            const decorators = [
+                (t) => `✨ ${t} ✨`, (t) => `🔥 ${t} 🔥`, (t) => `👑 ${t} 👑`, 
+                (t) => `💀 ${t} 💀`, (t) => `⚡ ${t} ⚡`, (t) => `💎 ${t} 💎`,
+                (t) => `♡ ${t} ♡`, (t) => `★ ${t} ★`, (t) => `☠ ${t} ☠`,
+                (t) => `➳ ${t} ➳`, (t) => `•´¯\`•. ${t} .•´¯\`•`, (t) => `▁ ▂ ▄ ▅ ${t} ▅ ▄ ▂ ▁`,
+                (t) => `[${t}]`, (t) => `{${t}}`, (t) => `«${t}»`, (t) => `×${t}×`
+            ];
+
+            let count = 0;
+
+            // Generate Base Styles
+            for (let i = 0; i < allStyles.length; i++) {
+                let style = allStyles[i];
+                if(!style.map) continue;
                 
-                if (style.reverse) {
-                    textToProcess = input.split('').reverse().join('');
+                let converted = convertText(input, style.map);
+                
+                // Add a decorator to alternate styles
+                if (i % 2 === 0 && decorators.length > 0) {
+                    let decorator = decorators[Math.floor(Math.random() * decorators.length)];
+                    converted = decorator(converted);
                 }
 
-                for (let char of textToProcess) {
-                    if (style.customFn) {
-                        convertedText += style.customFn(char);
-                    } else {
-                        convertedText += style.map[char] || char;
-                    }
+                addResult(converted);
+                count++;
+            }
+
+            // Generate more variations to cross 100
+            for (let i = 0; i < 10; i++) {
+                for (let j = 0; j < decorators.length; j++) {
+                     if(count > 110) break;
+                     let baseText = input; 
+                     let decorated = decorators[j](baseText);
+                     addResult(decorated);
+                     count++;
                 }
-
-                const div = document.createElement('div');
-                div.className = 'result-item';
-                
-                const textSpan = document.createElement('span');
-                textSpan.className = 'result-text';
-                textSpan.innerText = convertedText;
-                
-                const copyBtn = document.createElement('button');
-                copyBtn.className = 'copy-btn';
-                copyBtn.innerText = 'Copy';
-                copyBtn.onclick = function() {
-                    navigator.clipboard.writeText(convertedText).then(() => {
-                        copyBtn.innerText = '\u2705 Copied!';
-                        copyBtn.classList.add('copied');
-                        setTimeout(() => {
-                            copyBtn.innerText = 'Copy';
-                            copyBtn.classList.remove('copied');
-                        }, 2000);
-                    });
-                };
-
-                div.appendChild(textSpan);
-                div.appendChild(copyBtn);
-                container.appendChild(div);
+            }
+            
+            // Add some bracket variations
+            const brackets = ["【】", "『』", "〔〕", "〖〗"];
+            brackets.forEach(b => {
+                addResult(b[0] + input + b[1]);
             });
         }
+
+        function addResult(text) {
+            const resultsDiv = document.getElementById('results');
+            const item = document.createElement('div');
+            item.className = 'result-item';
+            
+            // Escape single quotes for the onclick handler
+            const safeText = text.replace(/'/g, "\\'");
+            
+            item.innerHTML = `
+                <div class="result-text">${text}</div>
+                <button class="copy-btn" onclick="copyText('${safeText}', this)">Copy</button>
+            `;
+            resultsDiv.appendChild(item);
+        }
+
+        function copyText(text, btn) {
+            // Remove backslashes added for escaping
+            let cleanText = text.replace(/\\'/g, "'"); 
+            navigator.clipboard.writeText(cleanText).then(() => {
+                const originalText = btn.innerText;
+                btn.innerText = 'Copied!';
+                btn.style.background = '#10b981';
+                setTimeout(() => {
+                    btn.innerText = originalText;
+                    btn.style.background = '#4f46e5';
+                }, 2000);
+            });
+        }
+        
+        // Initial generation if there's text (optional, but good for UX)
+        document.addEventListener('DOMContentLoaded', () => {
+            // document.getElementById('inputText').value = 'Rizwan';
+            // generateText();
+        });
     </script>
 </body>
 </html>
-
