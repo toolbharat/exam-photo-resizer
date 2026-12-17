@@ -1,9 +1,11 @@
-﻿<!DOCTYPE html>
+
+<!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="google-site-verification" content="tlzrOaoU-WR5NCPKOZP6TkNLgj0IyDJJ8ccoMWkeKhY" />
+
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-L5K09RC5D2"></script>
     <script>
       window.dataLayer = window.dataLayer || [];
@@ -11,11 +13,18 @@
       gtag('js', new Date());
       gtag('config', 'G-L5K09RC5D2');
     </script>
-    <title>About Us  PixSathi | Free Exam Photo & Signature Resizer</title>
-    <meta name="description" content="About PixSathi  India's free exam photo & signature resizer. Learn about our mission, our tools, and the team behind it.">
+
+    <title>About PixSathi | Free Online Photo, PDF & Finance Tools</title>
+
+    <meta name="description" content="Learn about PixSathi, a free online tools platform offering photo, PDF, exam, finance and student tools. Simple, fast and privacy-focused tools for everyone.">
+
+    <meta name="robots" content="index, follow">
+
     <link rel="canonical" href="https://www.pixsathi.in/about">
+
     <script defer src="/_vercel/insights/script.js"></script>
     <link rel="stylesheet" href="/style.css">
+
     <style>
         .about-container { max-width: 800px; margin: 0 auto; padding: 30px; background: #ffffff; border-radius: 12px; box-shadow: 0 4px 12px rgba(0,0,0,0.1); line-height: 1.8; color: #2d3748; }
         .about-container h1 { font-size: 32px; color: #1a202c; margin-bottom: 8px; }
@@ -31,27 +40,30 @@
         .info-box { margin-top: 20px; padding: 16px; background: #ebf8ff; border-left: 4px solid #4299e1; border-radius: 8px; color: #2c5282; font-size: 14px; }
         .back-link { display: inline-block; margin-bottom: 20px; color: #667eea; text-decoration: none; font-size: 14px; font-weight: 600; }
         .back-link:hover { text-decoration: underline; }
-    .preview-box img {
-    max-width: 240px !important;
-    max-height: 160px !important;
-    width: auto !important;
-    height: auto !important;
-    object-fit: contain;
-    display: block;
-    margin: 0 auto;
-    border-radius: 6px;
-}
 
-.preview-box {
-    text-align: center;
-    padding: 10px;
-}
+        .preview-box img {
+            max-width: 240px !important;
+            max-height: 160px !important;
+            width: auto !important;
+            height: auto !important;
+            object-fit: contain;
+            display: block;
+            margin: 0 auto;
+            border-radius: 6px;
+        }
 
-</style>
-<script src="https://cdn.jsdelivr.net/npm/heic2any@0.0.4/dist/heic2any.min.js"></script>
-<script src="/heic-fix.js"></script>
+        .preview-box {
+            text-align: center;
+            padding: 10px;
+        }
+    </style>
+
+    <script src="https://cdn.jsdelivr.net/npm/heic2any@0.0.4/dist/heic2any.min.js"></script>
+    <script src="/heic-fix.js"></script>
+
     <!-- HEIC Converter Library -->
     <script src="https://cdn.jsdelivr.net/npm/heic2any@0.0.4/dist/heic2any.min.js"></script>
+
     <!-- Universal HEIC Converter Script for All Pages -->
     <script>
         document.addEventListener('DOMContentLoaded', () => {
@@ -60,10 +72,10 @@
                 input.addEventListener('change', async (e) => {
                     const files = Array.from(input.files);
                     if (files.length === 0) return;
-                    
+
                     let hasHeic = false;
                     const dataTransfer = new DataTransfer();
-                    
+
                     for (let file of files) {
                         if (file.name.toLowerCase().endsWith('.heic') || file.type === 'image/heic') {
                             hasHeic = true;
@@ -79,44 +91,50 @@
                             dataTransfer.items.add(file);
                         }
                     }
-                    
+
                     if (hasHeic) {
-                        e.stopImmediatePropagation(); 
+                        e.stopImmediatePropagation();
                         input.files = dataTransfer.files;
                         input.dispatchEvent(new Event('change', { bubbles: true }));
                     }
-                }, true); 
+                }, true);
             });
         });
     </script>
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "WebPage",
-  "name": "PixSathi - Free Online Tools",
-  "url": "https://www.pixsathi.in/",
-  "publisher": {
-    "@type": "Organization",
-    "name": "PixSathi",
-    "logo": {
-      "@type": "ImageObject",
-      "url": "https://www.pixsathi.in/favicon.ico"
+
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "AboutPage",
+      "name": "About PixSathi",
+      "description": "Learn about PixSathi, a free online tools platform offering photo, PDF, exam, finance and student tools.",
+      "url": "https://www.pixsathi.in/about",
+      "mainEntity": {
+        "@type": "Organization",
+        "name": "PixSathi",
+        "url": "https://www.pixsathi.in/",
+        "logo": "https://www.pixsathi.in/favicon.ico",
+        "description": "Free online tools for photo, PDF, finance, exams and everyday digital tasks.",
+        "founder": {
+          "@type": "Person",
+          "name": "Rizwan Ali"
+        },
+        "email": "pixsathi@gmail.com"
+      }
     }
-  }
-}
-</script>
+    </script>
 </head>
 
 <body>
 
-        <header class="header">
+    <header class="header">
         <div class="container">
             <div class="logo"> PixSathi</div>
             <p class="tagline">Free Online Tools for Everyone - 100% Free - Private</p>
             <nav class="nav" aria-label="Main navigation">
-                <a href="/">  Home</a>
+                <a href="/"> Home</a>
                 <a href="/exams/" style="background:#f59e0b;color:white;padding:4px 10px;border-radius:6px;font-weight:600;"> Indian Exams</a>
-                <a href="/international/" style="background:#10b981;color:white;padding:4px 10px;border-radius:6px;font-weight:600;"> ï¸ International Tools</a>
+                <a href="/international/" style="background:#10b981;color:white;padding:4px 10px;border-radius:6px;font-weight:600;"> ï¸ International Tools</a>
                 <a href="/finance/" style="background:#10b981;color:white;padding:4px 10px;border-radius:6px;font-weight:600;"> Finance</a>
                 <a href="/blog/"> Blog</a>
                 <a href="/contact"> Contact</a>
@@ -129,61 +147,65 @@
         <a href="/" class="back-link"> Back to Home</a>
 
         <div class="about-container">
+
             <h1>About PixSathi</h1>
-            <p class="subtitle">India's free exam photo & signature resizer  simple, fast, and 100% private.</p>
 
-            <p>PixSathi is a free online exam photo & signature resizer built for Indian exam students. Our goal is to give you all the photo and signature tools you need to fill exam forms  without any signup, without any payment, and without any privacy risk.</p>
+            <p class="subtitle">Free Online Tools for Everyone - Simple, Fast & Private.</p>
 
-            <p>Whether you are filling out a form for SSC, IBPS, GATE, NEET, JEE, UPSC, or any other exam  everything you need is available on PixSathi.</p>
+            <p>PixSathi is a free online tools platform designed to make everyday digital tasks easier, faster, and more accessible for everyone.</p>
+
+            <p>From photo and signature resizing for Indian government exams to PDF tools, image editing, finance calculators, and student utilities, PixSathi provides useful online tools in one convenient place.</p>
+
+            <p>Our goal is simple: to help students, professionals, and everyday internet users complete their digital tasks without complicated software, unnecessary signups, or hidden charges.</p>
 
             <h2>Our Mission</h2>
 
-            <p>In India, resizing photos and signatures for exam forms is very difficult. Most websites are:</p>
+            <p>We believe that useful online tools should be accessible to everyone. Many online tools are complicated, expensive, or require users to create accounts just to perform simple tasks.</p>
+
+            <p>PixSathi aims to make these tasks easier through:</p>
 
             <ul>
-                <li>Slow</li>
-                <li>Full of ads</li>
-                <li>Ask for signup</li>
-                <li>Upload files to their server</li>
-                <li>Don't give the exact size</li>
-            </ul>
-
-            <p>PixSathi is the solution to all these problems. Our mission is simple:</p>
-
-            <ul>
-                <li><strong>100% Free:</strong> No signup, no payment, no hidden charges</li>
-                <li><strong>Privacy First:</strong> Files are processed on your device  never on a server</li>
-                <li><strong>Fast:</strong> No waiting  instant results</li>
-                <li><strong>Exam-Ready:</strong> Exact size for every exam</li>
-                <li><strong>Made for India:</strong> Built for the needs of Indian exam students</li>
+                <li><strong>100% Free:</strong> Access useful tools without subscription fees or hidden charges.</li>
+                <li><strong>Privacy First:</strong> Tools that support browser-based processing are designed to keep your files on your device.</li>
+                <li><strong>Simple & Fast:</strong> Easy-to-use tools with a straightforward interface.</li>
+                <li><strong>Useful Results:</strong> Helpful settings and specifications for different tasks.</li>
+                <li><strong>Made for Everyone:</strong> Tools for students, professionals, creators, and everyday internet users.</li>
             </ul>
 
             <h2>Our Tools</h2>
 
-            <p>PixSathi offers these tools:</p>
+            <p>PixSathi offers a growing collection of free online tools across multiple categories:</p>
 
             <ul>
-                <li><strong>Exam Photo Resizer:</strong> Exact photo size for 45+ exams</li>
-                <li><strong>Signature Resizer:</strong> Signature size for exam forms</li>
-                <li><strong>Image Compressor:</strong> Reduce JPG/PNG file size</li>
-                <li><strong>JPG to PDF:</strong> Convert images to PDF</li>
-                <li><strong>PDF to Image:</strong> Extract PDF pages as JPG/PNG</li>
-                <li><strong>Image Converter:</strong> JPG, PNG, WebP  any format</li>
-                <li><strong>PDF Merger:</strong> Merge multiple PDFs</li>
-                <li><strong>Word to PDF:</strong> Convert Word documents to PDF</li>
-                <li><strong>QR Code Generator:</strong> Create QR codes for text/URL</li>
-                <li><strong>Excel Merger:</strong> Merge multiple Excel files</li>
+                <li><strong>Photo & Image Tools:</strong> Exam Photo Resizer, Signature Resizer, Passport Photo Maker, Image Compressor, Photo Merger, and Image Converter.</li>
+                <li><strong>PDF Tools:</strong> JPG to PDF, PDF to Image, PDF Merger, PDF Password Remover, and Word to PDF.</li>
+                <li><strong>Finance Tools:</strong> Financial calculators and useful money-related tools.</li>
+                <li><strong>Student & Exam Tools:</strong> Photo and signature utilities for Indian competitive exam applicants.</li>
+                <li><strong>International Tools:</strong> Passport photo tools and other useful utilities for users worldwide.</li>
+                <li><strong>Other Utilities:</strong> QR Code Generator, Excel Merger, and additional productivity tools.</li>
             </ul>
 
-            <h2>Data Source</h2>
+            <p>We continuously work to improve our tools and introduce new features based on user needs.</p>
 
-            <p>Our information is taken from these official sources:</p>
+            <h2>Accuracy & Data Sources</h2>
+
+            <p>For exam-related photo and signature specifications, we refer to publicly available official notifications and examination authority websites wherever available.</p>
 
             <ul>
-                <li><strong>Official exam notifications:</strong> Photo and signature specifications</li>
-                <li><strong>Official exam websites:</strong> SSC, IBPS, GATE, NEET, JEE, UPSC, RRB</li>
-                <li><strong>Publicly available data:</strong> Verified and cross-checked</li>
+                <li><strong>Official Exam Notifications:</strong> Photo and signature requirements published by examination authorities.</li>
+                <li><strong>Official Websites:</strong> Information from authorities such as SSC, IBPS, GATE, NEET, JEE, UPSC, and RRB.</li>
+                <li><strong>Publicly Available Information:</strong> Information reviewed and cross-checked wherever possible.</li>
             </ul>
+
+            <p>Exam requirements may change. Users should always verify the latest specifications in the relevant official notification before submitting an application.</p>
+
+            <h2>Privacy & Security</h2>
+
+            <p>We value the privacy of our users and aim to make online tasks simple and secure.</p>
+
+            <p>Tools that use browser-based processing are designed to process files directly on your device rather than uploading them to our servers. Processing methods may differ between individual tools.</p>
+
+            <p>We aim to provide access to our free tools without requiring users to create an account. For complete information about data collection, cookies, and privacy practices, please read our <a href="/privacy-policy">Privacy Policy</a>.</p>
 
             <h2>Founder</h2>
 
@@ -195,28 +217,35 @@
                 </div>
             </div>
 
-            <p style="margin-top: 16px;">Rizwan Ali started PixSathi because resizing photos for exam forms in India is still difficult. His dream is that every exam student in India can easily create their photo and signature for their form  without any hassle.</p>
+            <p style="margin-top: 16px;">PixSathi was started by Rizwan Ali with a simple idea: making useful online tools accessible to everyone.</p>
 
-            <h2>Contact</h2>
+            <p>It began with a focus on helping Indian students prepare photos and signatures for examination forms. Over time, the platform has expanded to include photo, PDF, finance, and other useful online tools.</p>
+
+            <p>The vision is to make PixSathi a reliable destination for free and easy-to-use online utilities for people in India and around the world.</p>
+
+            <h2>Contact Us</h2>
+
+            <p>Have a question, suggestion, or feedback? We would love to hear from you.</p>
 
             <ul>
                 <li><strong>Email:</strong> <a href="mailto:pixsathi@gmail.com">pixsathi@gmail.com</a></li>
             </ul>
 
             <div class="info-box">
-                <strong> Note:</strong> PixSathi is an independent platform. We have no official connection with any exam authority, bank, or government agency.
+                <strong>Note:</strong> PixSathi is an independent platform. We are not affiliated with or officially connected to any government department, examination authority, bank, or institution.
             </div>
+
         </div>
 
     </main>
 
     <footer class="footer">
         <div class="container">
-            <p>© 2026 PixSathi | Made for India </p>
+            <p>© 2026 PixSathi | Made for Everyone</p>
             <p style="margin-top: 8px; font-size: 13px;">
-                <a href="/">  Home</a>  
-                <a href="/about">About</a>  
-                <a href="/privacy-policy">Privacy</a>  
+                <a href="/"> Home</a>
+                <a href="/about">About</a>
+                <a href="/privacy-policy">Privacy</a>
                 <a href="/disclaimer">Disclaimer</a>
             </p>
             <div style="margin-top: 15px;">
@@ -230,5 +259,3 @@
     <script src="/script.js" defer></script>
 </body>
 </html>
-
-
